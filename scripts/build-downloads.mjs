@@ -45,7 +45,7 @@ const AJR_SCALE = [['A+', 90], ['A', 85], ['A−', 80], ['B+', 75], ['B', 70], [
 const ajr = new Map()
 for (const j of core) {
   const r = j.early_stage_rating
-  if (!r || r.version !== 'AJR-E-1.1' || !['official', 'provisional'].includes(r.rating_status) || r.lifecycle_stage === 'mature' || r.total == null) continue
+  if (!r || !['AJR-E-1.1', 'AJR-E-1.2'].includes(r.version) || !['official', 'provisional'].includes(r.rating_status) || r.lifecycle_stage === 'mature' || r.total == null) continue
   ajr.set(j.posi_id, r.rating ?? AJR_SCALE.find(([, min]) => r.total >= min)?.[0] ?? null)
 }
 // PCI, when the edition has none. PCI is a Core Collection indicator: it is

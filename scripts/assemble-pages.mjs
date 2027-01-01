@@ -104,9 +104,10 @@ cpSync(siteDir, join(OUT, 'site', stamp.format), { recursive: true })
 // Snapshots the data layer points at are always kept whole.
 const current = JSON.parse(readFileSync('current.json', 'utf-8'))
 const keep = new Set([current.snapshot])
-for (const r of existsSync('releases') ? readdirSync('releases') : []) {
-  const m = join('releases', r, 'manifest.json')
-  if (existsSync(m)) { const s = JSON.parse(readFileSync(m, 'utf-8')).snapshot; if (s) keep.add(s) }
+// A release manifest does not name its snapshot: a snapshot's own manifest says which release it is.
+for (const id of readdirSync('snapshots')) {
+  const m = join('snapshots', id, 'manifest.json')
+  if (existsSync(m) && JSON.parse(readFileSync(m, 'utf-8')).is_official_release) keep.add(id)
 }
 const order = id => { const [, d, n] = id.match(/^(\d{4}-\d{2}-\d{2})(?:-(\d+))?$/) ?? [, id, '1']; return `${d}-${String(n ?? 1).padStart(4, '0')}` }
 const snapshots = readdirSync(join(OUT, 'snapshots')).sort((a, b) => order(a).localeCompare(order(b)))

@@ -153,6 +153,22 @@ To publish by hand, from a posi-data checkout:
 node scripts/publish-data-snapshot.mjs --out /path/to/posi-data-delivery --engine-commit <posi-engine sha>
 ```
 
+## Going back to an earlier snapshot
+
+The sync publishes whatever posi-data holds, so pointing `current.json` at an
+earlier snapshot is undone within 20 minutes. To go back:
+
+1. Commit a file `HOLD` with one line saying why, and in the same commit set
+   `current.json` back to what it was at the earlier snapshot
+   (`git show <commit>:current.json`). The push deploys it. While `HOLD`
+   exists no new snapshot is published.
+2. Correct posi-data, where the data comes from.
+3. Delete `HOLD`. The next sync publishes the corrected data as a new
+   snapshot. The faulty one stays in the record.
+
+The full procedure, rankings and website included, is in posi-data's
+[RELEASE-RUNBOOK.md](https://github.com/WENSHAO521/posi-data/blob/master/RELEASE-RUNBOOK.md).
+
 ## Hosting
 
 GitHub Pages with the custom domain `data.posi.panorama-sg.com` (`CNAME`,
