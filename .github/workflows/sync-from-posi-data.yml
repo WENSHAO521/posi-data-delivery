@@ -56,6 +56,13 @@ jobs:
         id: decide
         run: |
           set -euo pipefail
+          # A file HOLD stops new snapshots, so a rollback here is not undone by the next check (README).
+          if [ -f HOLD ]; then
+            echo "::warning::HOLD: $(cat HOLD)"
+            echo "On hold, no new snapshot: $(cat HOLD)" >> "$GITHUB_STEP_SUMMARY"
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           DATA_SHA=$(git -C _posi-data rev-parse HEAD)
           # Collection checksums and component versions posi-data would publish now, against the current snapshot's.
           (cd _posi-data && node scripts/publish-data-snapshot.mjs --checksums-only --with-versions) > "$RUNNER_TEMP/next.json"
