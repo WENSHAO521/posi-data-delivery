@@ -156,7 +156,7 @@ node scripts/publish-data-snapshot.mjs --out /path/to/posi-data-delivery --engin
 ## Going back to an earlier snapshot
 
 The sync publishes whatever posi-data holds, so pointing `current.json` at an
-earlier snapshot is undone within 20 minutes. To go back:
+earlier snapshot is undone by its next run. To go back:
 
 1. Commit a file `HOLD` with one line saying why, and in the same commit set
    `current.json` back to what it was at the earlier snapshot
