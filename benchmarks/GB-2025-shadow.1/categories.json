@@ -1,0 +1,632 @@
+[
+ {
+  "category": "P1.01",
+  "name": "Mathematics",
+  "benchmark": 1230,
+  "standard": 1073,
+  "provisional": 157,
+  "items": 329041,
+  "citations": 1188207,
+  "left_out": 478,
+  "left_out_for": {
+   "data": 219,
+   "subject": 259
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P1.02",
+  "name": "Computer and Information Sciences",
+  "benchmark": 1507,
+  "standard": 1196,
+  "provisional": 311,
+  "items": 406187,
+  "citations": 3183412,
+  "left_out": 2096,
+  "left_out_for": {
+   "data": 799,
+   "subject": 1297
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P1.03",
+  "name": "Physical Sciences",
+  "benchmark": 468,
+  "standard": 415,
+  "provisional": 53,
+  "items": 419866,
+  "citations": 4000476,
+  "left_out": 316,
+  "left_out_for": {
+   "data": 133,
+   "subject": 183
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P1.04",
+  "name": "Chemical Sciences",
+  "benchmark": 563,
+  "standard": 482,
+  "provisional": 81,
+  "items": 531964,
+  "citations": 7039261,
+  "left_out": 497,
+  "left_out_for": {
+   "data": 189,
+   "subject": 308
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P1.05",
+  "name": "Earth and Related Environmental Sciences",
+  "benchmark": 1037,
+  "standard": 887,
+  "provisional": 150,
+  "items": 403587,
+  "citations": 4588092,
+  "left_out": 818,
+  "left_out_for": {
+   "data": 340,
+   "subject": 478
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P1.06",
+  "name": "Biological Sciences",
+  "benchmark": 1508,
+  "standard": 1320,
+  "provisional": 188,
+  "items": 470849,
+  "citations": 4543026,
+  "left_out": 1083,
+  "left_out_for": {
+   "data": 388,
+   "subject": 695
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P1.07",
+  "name": "Other Natural Sciences",
+  "benchmark": 0,
+  "standard": 0,
+  "provisional": 0,
+  "items": 0,
+  "citations": 0,
+  "left_out": 0,
+  "left_out_for": {
+   "data": 0,
+   "subject": 0
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P2.01",
+  "name": "Civil Engineering",
+  "benchmark": 547,
+  "standard": 444,
+  "provisional": 103,
+  "items": 167679,
+  "citations": 1532142,
+  "left_out": 696,
+  "left_out_for": {
+   "data": 212,
+   "subject": 484
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P2.02",
+  "name": "Electrical, Electronic and Information Engineering",
+  "benchmark": 787,
+  "standard": 636,
+  "provisional": 151,
+  "items": 349529,
+  "citations": 2927731,
+  "left_out": 717,
+  "left_out_for": {
+   "data": 300,
+   "subject": 417
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P2.03",
+  "name": "Mechanical Engineering",
+  "benchmark": 572,
+  "standard": 482,
+  "provisional": 90,
+  "items": 216177,
+  "citations": 1688047,
+  "left_out": 584,
+  "left_out_for": {
+   "data": 194,
+   "subject": 390
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P2.04",
+  "name": "Chemical Engineering",
+  "benchmark": 17,
+  "standard": 13,
+  "provisional": 4,
+  "items": 11969,
+  "citations": 208430,
+  "left_out": 44,
+  "left_out_for": {
+   "data": 13,
+   "subject": 31
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P2.05",
+  "name": "Materials Engineering",
+  "benchmark": 540,
+  "standard": 456,
+  "provisional": 84,
+  "items": 415921,
+  "citations": 6102711,
+  "left_out": 570,
+  "left_out_for": {
+   "data": 189,
+   "subject": 381
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P2.06",
+  "name": "Medical Engineering",
+  "benchmark": 2,
+  "standard": 2,
+  "provisional": 0,
+  "items": 1868,
+  "citations": 24945,
+  "left_out": 71,
+  "left_out_for": {
+   "data": 9,
+   "subject": 62
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P2.07",
+  "name": "Environmental Engineering",
+  "benchmark": 628,
+  "standard": 528,
+  "provisional": 100,
+  "items": 257619,
+  "citations": 2851582,
+  "left_out": 811,
+  "left_out_for": {
+   "data": 287,
+   "subject": 524
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P2.08",
+  "name": "Environmental Biotechnology",
+  "benchmark": 0,
+  "standard": 0,
+  "provisional": 0,
+  "items": 0,
+  "citations": 0,
+  "left_out": 3,
+  "left_out_for": {
+   "data": 2,
+   "subject": 1
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P2.09",
+  "name": "Industrial Biotechnology",
+  "benchmark": 0,
+  "standard": 0,
+  "provisional": 0,
+  "items": 0,
+  "citations": 0,
+  "left_out": 0,
+  "left_out_for": {
+   "data": 0,
+   "subject": 0
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P2.10",
+  "name": "Nanotechnology",
+  "benchmark": 2,
+  "standard": 2,
+  "provisional": 0,
+  "items": 231,
+  "citations": 2469,
+  "left_out": 50,
+  "left_out_for": {
+   "data": 19,
+   "subject": 31
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P2.11",
+  "name": "Other Engineering and Technologies",
+  "benchmark": 465,
+  "standard": 391,
+  "provisional": 74,
+  "items": 183039,
+  "citations": 2222060,
+  "left_out": 434,
+  "left_out_for": {
+   "data": 171,
+   "subject": 263
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P3.01",
+  "name": "Basic Medicine",
+  "benchmark": 726,
+  "standard": 619,
+  "provisional": 107,
+  "items": 314504,
+  "citations": 2002397,
+  "left_out": 1084,
+  "left_out_for": {
+   "data": 346,
+   "subject": 738
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P3.02",
+  "name": "Clinical Medicine",
+  "benchmark": 8167,
+  "standard": 6776,
+  "provisional": 1391,
+  "items": 3278825,
+  "citations": 17731815,
+  "left_out": 5136,
+  "left_out_for": {
+   "data": 2681,
+   "subject": 2455
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P3.03",
+  "name": "Health Sciences",
+  "benchmark": 3583,
+  "standard": 3032,
+  "provisional": 551,
+  "items": 973955,
+  "citations": 6285900,
+  "left_out": 3737,
+  "left_out_for": {
+   "data": 1544,
+   "subject": 2193
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P3.04",
+  "name": "Health Biotechnology",
+  "benchmark": 1,
+  "standard": 1,
+  "provisional": 0,
+  "items": 63,
+  "citations": 667,
+  "left_out": 69,
+  "left_out_for": {
+   "data": 6,
+   "subject": 63
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P3.05",
+  "name": "Other Medical Sciences",
+  "benchmark": 4,
+  "standard": 4,
+  "provisional": 0,
+  "items": 1093,
+  "citations": 3082,
+  "left_out": 54,
+  "left_out_for": {
+   "data": 6,
+   "subject": 48
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P4.01",
+  "name": "Agriculture, Forestry and Fisheries",
+  "benchmark": 1703,
+  "standard": 1426,
+  "provisional": 277,
+  "items": 343384,
+  "citations": 1472604,
+  "left_out": 1548,
+  "left_out_for": {
+   "data": 637,
+   "subject": 911
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P4.02",
+  "name": "Animal and Dairy Science",
+  "benchmark": 240,
+  "standard": 211,
+  "provisional": 29,
+  "items": 69783,
+  "citations": 383512,
+  "left_out": 226,
+  "left_out_for": {
+   "data": 87,
+   "subject": 139
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P4.03",
+  "name": "Veterinary Science",
+  "benchmark": 105,
+  "standard": 94,
+  "provisional": 11,
+  "items": 36300,
+  "citations": 109646,
+  "left_out": 175,
+  "left_out_for": {
+   "data": 28,
+   "subject": 147
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P4.04",
+  "name": "Agricultural Biotechnology",
+  "benchmark": 0,
+  "standard": 0,
+  "provisional": 0,
+  "items": 0,
+  "citations": 0,
+  "left_out": 1,
+  "left_out_for": {
+   "data": 0,
+   "subject": 1
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P4.05",
+  "name": "Other Agricultural Sciences",
+  "benchmark": 0,
+  "standard": 0,
+  "provisional": 0,
+  "items": 0,
+  "citations": 0,
+  "left_out": 0,
+  "left_out_for": {
+   "data": 0,
+   "subject": 0
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P5.01",
+  "name": "Psychology",
+  "benchmark": 1332,
+  "standard": 1137,
+  "provisional": 195,
+  "items": 244485,
+  "citations": 1373650,
+  "left_out": 1256,
+  "left_out_for": {
+   "data": 414,
+   "subject": 842
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.02",
+  "name": "Economics and Business",
+  "benchmark": 8326,
+  "standard": 6834,
+  "provisional": 1492,
+  "items": 1122247,
+  "citations": 4770025,
+  "left_out": 5149,
+  "left_out_for": {
+   "data": 2953,
+   "subject": 2196
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.03",
+  "name": "Educational Sciences",
+  "benchmark": 6756,
+  "standard": 5544,
+  "provisional": 1212,
+  "items": 865496,
+  "citations": 1977990,
+  "left_out": 4870,
+  "left_out_for": {
+   "data": 2632,
+   "subject": 2238
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.04",
+  "name": "Sociology",
+  "benchmark": 819,
+  "standard": 694,
+  "provisional": 125,
+  "items": 115571,
+  "citations": 386219,
+  "left_out": 1071,
+  "left_out_for": {
+   "data": 302,
+   "subject": 769
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.05",
+  "name": "Law",
+  "benchmark": 3303,
+  "standard": 2607,
+  "provisional": 696,
+  "items": 400780,
+  "citations": 302234,
+  "left_out": 2126,
+  "left_out_for": {
+   "data": 1438,
+   "subject": 688
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.06",
+  "name": "Political Science",
+  "benchmark": 1631,
+  "standard": 1357,
+  "provisional": 274,
+  "items": 180042,
+  "citations": 416020,
+  "left_out": 1390,
+  "left_out_for": {
+   "data": 598,
+   "subject": 792
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.07",
+  "name": "Social and Economic Geography",
+  "benchmark": 846,
+  "standard": 723,
+  "provisional": 123,
+  "items": 100783,
+  "citations": 467975,
+  "left_out": 960,
+  "left_out_for": {
+   "data": 317,
+   "subject": 643
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.08",
+  "name": "Media and Communications",
+  "benchmark": 1127,
+  "standard": 936,
+  "provisional": 191,
+  "items": 117501,
+  "citations": 296907,
+  "left_out": 816,
+  "left_out_for": {
+   "data": 405,
+   "subject": 411
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P5.09",
+  "name": "Other Social Sciences",
+  "benchmark": 0,
+  "standard": 0,
+  "provisional": 0,
+  "items": 0,
+  "citations": 0,
+  "left_out": 0,
+  "left_out_for": {
+   "data": 0,
+   "subject": 0
+  },
+  "use": "not_ranked"
+ },
+ {
+  "category": "P6.01",
+  "name": "History and Archaeology",
+  "benchmark": 1826,
+  "standard": 1447,
+  "provisional": 379,
+  "items": 209919,
+  "citations": 116656,
+  "left_out": 1684,
+  "left_out_for": {
+   "data": 687,
+   "subject": 997
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P6.02",
+  "name": "Languages and Literature",
+  "benchmark": 4296,
+  "standard": 3555,
+  "provisional": 741,
+  "items": 485742,
+  "citations": 410681,
+  "left_out": 2591,
+  "left_out_for": {
+   "data": 1420,
+   "subject": 1171
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P6.03",
+  "name": "Philosophy, Ethics and Religion",
+  "benchmark": 2588,
+  "standard": 2050,
+  "provisional": 538,
+  "items": 276065,
+  "citations": 202019,
+  "left_out": 2097,
+  "left_out_for": {
+   "data": 971,
+   "subject": 1126
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P6.04",
+  "name": "Arts",
+  "benchmark": 1362,
+  "standard": 1090,
+  "provisional": 272,
+  "items": 138201,
+  "citations": 55488,
+  "left_out": 1018,
+  "left_out_for": {
+   "data": 431,
+   "subject": 587
+  },
+  "use": "rank_and_zone"
+ },
+ {
+  "category": "P6.05",
+  "name": "Other Humanities",
+  "benchmark": 14,
+  "standard": 12,
+  "provisional": 2,
+  "items": 1416,
+  "citations": 4177,
+  "left_out": 146,
+  "left_out_for": {
+   "data": 25,
+   "subject": 121
+  },
+  "use": "not_ranked"
+ }
+]

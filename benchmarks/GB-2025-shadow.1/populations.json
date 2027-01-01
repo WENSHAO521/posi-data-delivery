@@ -1,0 +1,11 @@
+{
+ "registry": 192330,
+ "active": 118606,
+ "evaluation_eligible": 93325,
+ "benchmark": 58628,
+ "benchmark_standard": 48476,
+ "benchmark_provisional": 10152,
+ "ranking_eligible": 58588,
+ "core_collection": 32,
+ "core_collection_in_benchmark": 1
+}

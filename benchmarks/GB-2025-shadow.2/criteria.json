@@ -1,0 +1,83 @@
+{
+ "method": "GLOBAL-BENCHMARK-1.0-shadow.1",
+ "exclusions": [
+  {
+   "id": "identity_conflict",
+   "step": "identity",
+   "text": "Its ISSNs belong to more than one registered journal."
+  },
+  {
+   "id": "identity_shared",
+   "step": "identity",
+   "text": "It shares a registered journal with another entry."
+  },
+  {
+   "id": "not_in_sources",
+   "step": "publications",
+   "text": "No source used places a publication in it."
+  },
+  {
+   "id": "no_items_in_window",
+   "step": "publications",
+   "text": "No article, review, data paper or software paper in the window."
+  },
+  {
+   "id": "mostly_other_paper_types",
+   "step": "publications",
+   "text": "More conference papers, preprints and book chapters than eligible items."
+  },
+  {
+   "id": "too_few_items",
+   "step": "data",
+   "text": "Fewer than 10 eligible items in the window."
+  },
+  {
+   "id": "citations_not_observable",
+   "step": "data",
+   "text": "Citations can be observed for under 75% of the items."
+  },
+  {
+   "id": "inventory_incomplete",
+   "step": "data",
+   "text": "Under 50% of the DOIs Crossref counts are in the inventory."
+  },
+  {
+   "id": "no_comparison_group",
+   "step": "data",
+   "text": "No item has a usable group for expected citations."
+  },
+  {
+   "id": "subject_unknown",
+   "step": "subject",
+   "text": "No subject could be derived from its publications."
+  },
+  {
+   "id": "no_single_category",
+   "step": "subject",
+   "text": "No category holds 35% of its publications."
+  },
+  {
+   "id": "subject_uncertain",
+   "step": "subject",
+   "text": "A leading category, but not at high confidence."
+  }
+ ],
+ "subject_confidence": [
+  "high",
+  "verified"
+ ],
+ "provisional": {
+  "items_under": 20,
+  "coverage_under": 0.9,
+  "inventory_under": 0.9,
+  "unresolved_over": 0.1,
+  "one_source_from": 0.8,
+  "normalized_under": 0.9,
+  "publication_years_under": 2
+ },
+ "category_size": {
+  "rank": 20,
+  "provisional_zone": 30,
+  "zone": 50
+ }
+}
