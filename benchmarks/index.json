@@ -1,0 +1,101 @@
+{
+ "note": "Snapshots of the comparison population (GLOBAL-BENCHMARK-1.0). An experimental snapshot is not used by any published rank, quartile or zone. Totals only: no list of journals is published.",
+ "specification": "https://github.com/WENSHAO521/posi-data/blob/master/GLOBAL-BENCHMARK-1.0-SPEC.md",
+ "current": null,
+ "current_experimental": "GB-2025-shadow.3",
+ "snapshots": [
+  {
+   "id": "GB-2025-shadow.3",
+   "status": "experimental",
+   "metric_year": 2025,
+   "method": "GLOBAL-BENCHMARK-1.0-shadow.1",
+   "ranking_indicator": "PNCI-2.0-shadow.3",
+   "created": "2026-12-31",
+   "replaces": "GB-2025-shadow.2",
+   "replaced_by": null,
+   "because": "PNCI-2.0-shadow.3: the register of retractions replaces OpenAlex's flag, and notices are no longer items (CITATION-INDICATORS-2.0-SPEC.md § 2).",
+   "populations": {
+    "registry": 192330,
+    "active": 118601,
+    "evaluation_eligible": 89499,
+    "benchmark": 56471,
+    "benchmark_standard": 46682,
+    "benchmark_provisional": 9789,
+    "ranking_eligible": 56432,
+    "core_collection": 32,
+    "core_collection_in_benchmark": 0
+   },
+   "manifest": "/benchmarks/GB-2025-shadow.3/manifest.json",
+   "files": [
+    "/benchmarks/GB-2025-shadow.3/criteria.json",
+    "/benchmarks/GB-2025-shadow.3/populations.json",
+    "/benchmarks/GB-2025-shadow.3/exclusions.json",
+    "/benchmarks/GB-2025-shadow.3/categories.json",
+    "/benchmarks/GB-2025-shadow.3/composition.json",
+    "/benchmarks/GB-2025-shadow.3/publications.json"
+   ]
+  },
+  {
+   "id": "GB-2025-shadow.2",
+   "status": "experimental",
+   "metric_year": 2025,
+   "method": "GLOBAL-BENCHMARK-1.0-shadow.1",
+   "ranking_indicator": "PNCI-2.0-shadow.2",
+   "created": "2026-12-31",
+   "replaces": "GB-2025-shadow.1",
+   "replaced_by": "GB-2025-shadow.3",
+   "because": "PNCI-2.0-shadow.2: uncited items with a DOI that is unregistered or registered at DataCite no longer count as observed zeros (CITATION-INDICATORS-2.0-SPEC.md § 5).",
+   "populations": {
+    "registry": 192330,
+    "active": 118606,
+    "evaluation_eligible": 89499,
+    "benchmark": 56471,
+    "benchmark_standard": 46682,
+    "benchmark_provisional": 9789,
+    "ranking_eligible": 56432,
+    "core_collection": 32,
+    "core_collection_in_benchmark": 0
+   },
+   "manifest": "/benchmarks/GB-2025-shadow.2/manifest.json",
+   "files": [
+    "/benchmarks/GB-2025-shadow.2/criteria.json",
+    "/benchmarks/GB-2025-shadow.2/populations.json",
+    "/benchmarks/GB-2025-shadow.2/exclusions.json",
+    "/benchmarks/GB-2025-shadow.2/categories.json",
+    "/benchmarks/GB-2025-shadow.2/composition.json",
+    "/benchmarks/GB-2025-shadow.2/publications.json"
+   ]
+  },
+  {
+   "id": "GB-2025-shadow.1",
+   "status": "experimental",
+   "metric_year": 2025,
+   "method": "GLOBAL-BENCHMARK-1.0-shadow.1",
+   "ranking_indicator": "PNCI-2.0-shadow.1",
+   "created": "2026-12-31",
+   "replaces": null,
+   "replaced_by": "GB-2025-shadow.2",
+   "because": null,
+   "populations": {
+    "registry": 192330,
+    "active": 118606,
+    "evaluation_eligible": 93325,
+    "benchmark": 58628,
+    "benchmark_standard": 48476,
+    "benchmark_provisional": 10152,
+    "ranking_eligible": 58588,
+    "core_collection": 32,
+    "core_collection_in_benchmark": 1
+   },
+   "manifest": "/benchmarks/GB-2025-shadow.1/manifest.json",
+   "files": [
+    "/benchmarks/GB-2025-shadow.1/criteria.json",
+    "/benchmarks/GB-2025-shadow.1/populations.json",
+    "/benchmarks/GB-2025-shadow.1/exclusions.json",
+    "/benchmarks/GB-2025-shadow.1/categories.json",
+    "/benchmarks/GB-2025-shadow.1/composition.json",
+    "/benchmarks/GB-2025-shadow.1/publications.json"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "snapshot_id": "GB-2025-shadow.3",
+ "shadow": true,
+ "method": "GLOBAL-BENCHMARK-1.0-shadow.1",
+ "metric_year": 2025,
+ "ranking_indicator": "PNCI-2.0-shadow.3",
+ "window": {
+  "items": [
+   2021,
+   2024
+  ],
+  "citing": [
+   2021,
+   2025
+  ]
+ },
+ "observation_cutoff": {
+  "publications_and_citations": "2026-10-14",
+  "opencitations": "10.6084/m9.figshare.24356626.v8",
+  "citing_year": 2025
+ },
+ "versions": {
+  "graph": "GRAPH-0.1",
+  "inventory": "INVENTORY-0.1",
+  "subjects": "PSC-CROSSWALK-1.0-shadow",
+  "taxonomy": "PSC 1.0.0"
+ },
+ "replaces": "GB-2025-shadow.2",
+ "because": "PNCI-2.0-shadow.3: the register of retractions replaces OpenAlex's flag, and notices are no longer items (CITATION-INDICATORS-2.0-SPEC.md § 2).",
+ "created": "2026-12-31",
+ "inputs": [
+  {
+   "role": "indicator_run",
+   "file": "summary.json",
+   "sha256": "6111334483baea1cfdd8663ea3362e149db8e37ab9c3fc9cec56e81441487ea0"
+  },
+  {
+   "role": "registry",
+   "file": "corpus.json.gz",
+   "sha256": "903899dc1daa4876955516709470f09dab4a3bf97a0c0da0e93880ca39388383"
+  },
+  {
+   "role": "identities",
+   "file": "journal-identities.jsonl",
+   "sha256": "e2f0c68fea958cd64db6cb8dc0ecf7ef0f64db5df97b1ed6c703ae39583c91b8"
+  },
+  {
+   "role": "indicators",
+   "file": "indicators.jsonl.gz",
+   "sha256": "a1b815ef377534069f5caf26f66f56abfd9a9f2fb575d566f7a42388f282f5b6"
+  },
+  {
+   "role": "subjects",
+   "file": "journal-subjects-2026-12-shadow.jsonl.gz",
+   "sha256": "901c9c85bfa9ba1512aecc2f1e76b927eeb64670d1a1f9796cc8b5849e3c34eb"
+  },
+  {
+   "role": "core_collection",
+   "file": "core-collection.json",
+   "sha256": "28824459b95ef06d977f5f74e3403c235d3ffe0c08675b5ec11324bcfcb1daba"
+  },
+  {
+   "role": "taxonomy",
+   "file": "v1.0.json",
+   "sha256": "c2d7f9e82cd35e55c3738aa0d535b9f62996cd8794287747bfbdef7643619686"
+  },
+  {
+   "role": "citation_graph",
+   "file": "graph.json",
+   "sha256": "4477d35f2596c30000b0169c755717c0d754b9ad8fce39dde972cf175594c63b"
+  }
+ ],
+ "files": {
+  "criteria.json": "f3013d638d078302f08a184a7460a9747cf2d62afd11d60452e18740b606bce2",
+  "populations.json": "313f875cd1c9c2a23d31cef279a5fc06c908dd0e938c8625fba54656662b0759",
+  "exclusions.json": "2505401aa70b44c19093ae6b33e69aba27524c4383bff10ca20e7e451351d5b5",
+  "categories.json": "91811afecfa1e8f3be9ea7979ed9ccbb626dfd929736e212b7316b544c463ae8",
+  "composition.json": "d59aeab8d565134dc47bb188a9d6f8ac54939ca3259d4395b8ed90351ee4f9f8",
+  "publications.json": "a73f9b30938823495e41743b189b3e72b17bc5b8574aa0e18a007da75a9709c6"
+ },
+ "journal_list": {
+  "file": "journals.jsonl.gz",
+  "journals": 192330,
+  "sha256_uncompressed": "df3e3ec065fd8e95c792eca5606bbe56e657a8d9810750ca464fe723d18f6663",
+  "public": false
+ }
+}

@@ -1,0 +1,5917 @@
+{
+ "note": "Comparison groups for expected citations by category, year and type; type null is all types together. Works in several categories are counted in items by weight.",
+ "groups": [
+  {
+   "category": "P1.01",
+   "year": 2021,
+   "type": null,
+   "works": 93125,
+   "items": 86101.386,
+   "expected_citations": 7.640043713251007
+  },
+  {
+   "category": "P1.01",
+   "year": 2021,
+   "type": "article",
+   "works": 92497,
+   "items": 85532.89,
+   "expected_citations": 5.959330875188276
+  },
+  {
+   "category": "P1.01",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 4,
+   "items": 2.86,
+   "expected_citations": 2.5286741271404183
+  },
+  {
+   "category": "P1.01",
+   "year": 2021,
+   "type": "review",
+   "works": 601,
+   "items": 545.475,
+   "expected_citations": 271.2392069682679
+  },
+  {
+   "category": "P1.01",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 23,
+   "items": 20.161,
+   "expected_citations": 6.849700224996359
+  },
+  {
+   "category": "P1.01",
+   "year": 2022,
+   "type": null,
+   "works": 92910,
+   "items": 86109.103,
+   "expected_citations": 4.37540810245968
+  },
+  {
+   "category": "P1.01",
+   "year": 2022,
+   "type": "article",
+   "works": 92268,
+   "items": 85546.416,
+   "expected_citations": 4.29093526214239
+  },
+  {
+   "category": "P1.01",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 4
+  },
+  {
+   "category": "P1.01",
+   "year": 2022,
+   "type": "review",
+   "works": 604,
+   "items": 531.155,
+   "expected_citations": 17.582778951026793
+  },
+  {
+   "category": "P1.01",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 36,
+   "items": 29.532,
+   "expected_citations": 11.552113191801924
+  },
+  {
+   "category": "P1.01",
+   "year": 2023,
+   "type": null,
+   "works": 89261,
+   "items": 82643.664,
+   "expected_citations": 3.040440538730765
+  },
+  {
+   "category": "P1.01",
+   "year": 2023,
+   "type": "article",
+   "works": 88564,
+   "items": 82015.72,
+   "expected_citations": 2.9772661250654804
+  },
+  {
+   "category": "P1.01",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 5,
+   "items": 4.754,
+   "expected_citations": 1.6827586224189695
+  },
+  {
+   "category": "P1.01",
+   "year": 2023,
+   "type": "review",
+   "works": 662,
+   "items": 598.336,
+   "expected_citations": 11.719135737384487
+  },
+  {
+   "category": "P1.01",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 30,
+   "items": 24.854,
+   "expected_citations": 2.838241245422122
+  },
+  {
+   "category": "P1.01",
+   "year": 2024,
+   "type": null,
+   "works": 93507,
+   "items": 86506.495,
+   "expected_citations": 1.6070862138351198
+  },
+  {
+   "category": "P1.01",
+   "year": 2024,
+   "type": "article",
+   "works": 92800,
+   "items": 85873.325,
+   "expected_citations": 1.572840683849465
+  },
+  {
+   "category": "P1.01",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 1
+  },
+  {
+   "category": "P1.01",
+   "year": 2024,
+   "type": "review",
+   "works": 660,
+   "items": 593.745,
+   "expected_citations": 6.3624777868976565
+  },
+  {
+   "category": "P1.01",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 45,
+   "items": 37.425,
+   "expected_citations": 4.773456674044937
+  },
+  {
+   "category": "P1.02",
+   "year": 2021,
+   "type": null,
+   "works": 156587,
+   "items": 138629.63,
+   "expected_citations": 13.03646736161774
+  },
+  {
+   "category": "P1.02",
+   "year": 2021,
+   "type": "article",
+   "works": 155449,
+   "items": 137640.132,
+   "expected_citations": 12.853539192033448
+  },
+  {
+   "category": "P1.02",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 71,
+   "items": 57.72,
+   "expected_citations": 13.582500665962097
+  },
+  {
+   "category": "P1.02",
+   "year": 2021,
+   "type": "review",
+   "works": 978,
+   "items": 857.987,
+   "expected_citations": 42.716389659378954
+  },
+  {
+   "category": "P1.02",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 89,
+   "items": 73.791,
+   "expected_citations": 8.723708509044389
+  },
+  {
+   "category": "P1.02",
+   "year": 2022,
+   "type": null,
+   "works": 177185,
+   "items": 157114.554,
+   "expected_citations": 9.737799535777558
+  },
+  {
+   "category": "P1.02",
+   "year": 2022,
+   "type": "article",
+   "works": 175651,
+   "items": 155779.898,
+   "expected_citations": 9.592137526837597
+  },
+  {
+   "category": "P1.02",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 162,
+   "items": 145.578,
+   "expected_citations": 10.356773255804764
+  },
+  {
+   "category": "P1.02",
+   "year": 2022,
+   "type": "review",
+   "works": 1247,
+   "items": 1081.56,
+   "expected_citations": 30.86098333145413
+  },
+  {
+   "category": "P1.02",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 125,
+   "items": 107.519,
+   "expected_citations": 7.460180687268398
+  },
+  {
+   "category": "P1.02",
+   "year": 2023,
+   "type": null,
+   "works": 196310,
+   "items": 173667.246,
+   "expected_citations": 6.811511139256404
+  },
+  {
+   "category": "P1.02",
+   "year": 2023,
+   "type": "article",
+   "works": 194335,
+   "items": 171929.96,
+   "expected_citations": 6.699460029319047
+  },
+  {
+   "category": "P1.02",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 221,
+   "items": 194.816,
+   "expected_citations": 16.224510350178644
+  },
+  {
+   "category": "P1.02",
+   "year": 2023,
+   "type": "review",
+   "works": 1586,
+   "items": 1395.743,
+   "expected_citations": 19.609376734872225
+  },
+  {
+   "category": "P1.02",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 168,
+   "items": 146.727,
+   "expected_citations": 3.871468261511906
+  },
+  {
+   "category": "P1.02",
+   "year": 2024,
+   "type": null,
+   "works": 230513,
+   "items": 203416.258,
+   "expected_citations": 3.4449640932199466
+  },
+  {
+   "category": "P1.02",
+   "year": 2024,
+   "type": "article",
+   "works": 228081,
+   "items": 201303.984,
+   "expected_citations": 3.3946721100589037
+  },
+  {
+   "category": "P1.02",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 299,
+   "items": 268.968,
+   "expected_citations": 3.6913203915695783
+  },
+  {
+   "category": "P1.02",
+   "year": 2024,
+   "type": "review",
+   "works": 1930,
+   "items": 1664.136,
+   "expected_citations": 9.68880675029412
+  },
+  {
+   "category": "P1.02",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 203,
+   "items": 179.169,
+   "expected_citations": 1.5870052796604937
+  },
+  {
+   "category": "P1.03",
+   "year": 2021,
+   "type": null,
+   "works": 146385,
+   "items": 133482.197,
+   "expected_citations": 14.747140268411632
+  },
+  {
+   "category": "P1.03",
+   "year": 2021,
+   "type": "article",
+   "works": 146051,
+   "items": 133180.576,
+   "expected_citations": 14.55102222231787
+  },
+  {
+   "category": "P1.03",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 25,
+   "items": 20.551,
+   "expected_citations": 12.944364150783107
+  },
+  {
+   "category": "P1.03",
+   "year": 2021,
+   "type": "review",
+   "works": 258,
+   "items": 233.054,
+   "expected_citations": 123.77549240081979
+  },
+  {
+   "category": "P1.03",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 51,
+   "items": 48.017,
+   "expected_citations": 30.297306830764594
+  },
+  {
+   "category": "P1.03",
+   "year": 2022,
+   "type": null,
+   "works": 147003,
+   "items": 134105.157,
+   "expected_citations": 11.20865032543281
+  },
+  {
+   "category": "P1.03",
+   "year": 2022,
+   "type": "article",
+   "works": 146684,
+   "items": 133825.414,
+   "expected_citations": 11.127656927281965
+  },
+  {
+   "category": "P1.03",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 28,
+   "items": 23.604,
+   "expected_citations": 9.084558860934292
+  },
+  {
+   "category": "P1.03",
+   "year": 2022,
+   "type": "review",
+   "works": 244,
+   "items": 215.778,
+   "expected_citations": 59.10359696403384
+  },
+  {
+   "category": "P1.03",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 47,
+   "items": 40.361,
+   "expected_citations": 24.945090788989148
+  },
+  {
+   "category": "P1.03",
+   "year": 2023,
+   "type": null,
+   "works": 147529,
+   "items": 134808.686,
+   "expected_citations": 8.110138754100484
+  },
+  {
+   "category": "P1.03",
+   "year": 2023,
+   "type": "article",
+   "works": 147196,
+   "items": 134513.179,
+   "expected_citations": 8.055995362275967
+  },
+  {
+   "category": "P1.03",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 38,
+   "items": 31.086,
+   "expected_citations": 7.225718376548573
+  },
+  {
+   "category": "P1.03",
+   "year": 2023,
+   "type": "review",
+   "works": 236,
+   "items": 211.933,
+   "expected_citations": 42.173188380062754
+  },
+  {
+   "category": "P1.03",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 59,
+   "items": 52.488,
+   "expected_citations": 9.851443705809208
+  },
+  {
+   "category": "P1.03",
+   "year": 2024,
+   "type": null,
+   "works": 158900,
+   "items": 145158.771,
+   "expected_citations": 4.686226604041947
+  },
+  {
+   "category": "P1.03",
+   "year": 2024,
+   "type": "article",
+   "works": 158551,
+   "items": 144846.925,
+   "expected_citations": 4.660136623433116
+  },
+  {
+   "category": "P1.03",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 26,
+   "items": 21.997,
+   "expected_citations": 3.9605335853011336
+  },
+  {
+   "category": "P1.03",
+   "year": 2024,
+   "type": "review",
+   "works": 268,
+   "items": 239.553,
+   "expected_citations": 20.104335824613692
+  },
+  {
+   "category": "P1.03",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 55,
+   "items": 50.295,
+   "expected_citations": 6.705443638932672
+  },
+  {
+   "category": "P1.04",
+   "year": 2021,
+   "type": null,
+   "works": 181058,
+   "items": 162413.45,
+   "expected_citations": 21.015918869592316
+  },
+  {
+   "category": "P1.04",
+   "year": 2021,
+   "type": "article",
+   "works": 179992,
+   "items": 161478.53,
+   "expected_citations": 20.498160527008373
+  },
+  {
+   "category": "P1.04",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 64,
+   "items": 53.616,
+   "expected_citations": 5.718226967101801
+  },
+  {
+   "category": "P1.04",
+   "year": 2021,
+   "type": "review",
+   "works": 991,
+   "items": 871.708,
+   "expected_citations": 118.01574824575658
+  },
+  {
+   "category": "P1.04",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 11,
+   "items": 9.596,
+   "expected_citations": 7.624847046558631
+  },
+  {
+   "category": "P1.04",
+   "year": 2022,
+   "type": null,
+   "works": 186704,
+   "items": 167455,
+   "expected_citations": 16.135193729584486
+  },
+  {
+   "category": "P1.04",
+   "year": 2022,
+   "type": "article",
+   "works": 185662,
+   "items": 166549.384,
+   "expected_citations": 15.850131323946417
+  },
+  {
+   "category": "P1.04",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 73,
+   "items": 59.083,
+   "expected_citations": 5.775339626151371
+  },
+  {
+   "category": "P1.04",
+   "year": 2022,
+   "type": "review",
+   "works": 953,
+   "items": 833.243,
+   "expected_citations": 73.9893015155118
+  },
+  {
+   "category": "P1.04",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 16,
+   "items": 13.289,
+   "expected_citations": 7.294416002014194
+  },
+  {
+   "category": "P1.04",
+   "year": 2023,
+   "type": null,
+   "works": 186241,
+   "items": 167113.932,
+   "expected_citations": 11.981358022154623
+  },
+  {
+   "category": "P1.04",
+   "year": 2023,
+   "type": "article",
+   "works": 185269,
+   "items": 166265.41,
+   "expected_citations": 11.806572870213836
+  },
+  {
+   "category": "P1.04",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 54,
+   "items": 44.243,
+   "expected_citations": 8.224804617172856
+  },
+  {
+   "category": "P1.04",
+   "year": 2023,
+   "type": "review",
+   "works": 908,
+   "items": 794.979,
+   "expected_citations": 48.744285531744836
+  },
+  {
+   "category": "P1.04",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 10,
+   "items": 9.3,
+   "expected_citations": 12.107526868764397
+  },
+  {
+   "category": "P1.04",
+   "year": 2024,
+   "type": null,
+   "works": 200300,
+   "items": 179596.919,
+   "expected_citations": 6.869495344987471
+  },
+  {
+   "category": "P1.04",
+   "year": 2024,
+   "type": "article",
+   "works": 199336,
+   "items": 178753.367,
+   "expected_citations": 6.773262439664238
+  },
+  {
+   "category": "P1.04",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 58,
+   "items": 48.603,
+   "expected_citations": 3.5635196830033165
+  },
+  {
+   "category": "P1.04",
+   "year": 2024,
+   "type": "review",
+   "works": 885,
+   "items": 777.189,
+   "expected_citations": 29.32245394730318
+  },
+  {
+   "category": "P1.04",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 21,
+   "items": 17.76,
+   "expected_citations": 1.9400641485979266
+  },
+  {
+   "category": "P1.05",
+   "year": 2021,
+   "type": null,
+   "works": 159574,
+   "items": 142612.82,
+   "expected_citations": 14.965198984846056
+  },
+  {
+   "category": "P1.05",
+   "year": 2021,
+   "type": "article",
+   "works": 158748,
+   "items": 141865.86,
+   "expected_citations": 14.775712716143989
+  },
+  {
+   "category": "P1.05",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 168,
+   "items": 152.816,
+   "expected_citations": 16.816362608138782
+  },
+  {
+   "category": "P1.05",
+   "year": 2021,
+   "type": "review",
+   "works": 644,
+   "items": 581.754,
+   "expected_citations": 60.784998048416135
+  },
+  {
+   "category": "P1.05",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 14,
+   "items": 12.391,
+   "expected_citations": 10.357702542348123
+  },
+  {
+   "category": "P1.05",
+   "year": 2022,
+   "type": null,
+   "works": 162656,
+   "items": 145220.521,
+   "expected_citations": 11.137856674092522
+  },
+  {
+   "category": "P1.05",
+   "year": 2022,
+   "type": "article",
+   "works": 161676,
+   "items": 144354.815,
+   "expected_citations": 10.981084713693463
+  },
+  {
+   "category": "P1.05",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 259,
+   "items": 236,
+   "expected_citations": 20.912537959270804
+  },
+  {
+   "category": "P1.05",
+   "year": 2022,
+   "type": "review",
+   "works": 699,
+   "items": 608.69,
+   "expected_citations": 44.59004419367566
+  },
+  {
+   "category": "P1.05",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 22,
+   "items": 21.016,
+   "expected_citations": 9.327137546468402
+  },
+  {
+   "category": "P1.05",
+   "year": 2023,
+   "type": null,
+   "works": 162725,
+   "items": 144710.394,
+   "expected_citations": 7.534353543340177
+  },
+  {
+   "category": "P1.05",
+   "year": 2023,
+   "type": "article",
+   "works": 161673,
+   "items": 143777.021,
+   "expected_citations": 7.428922251323718
+  },
+  {
+   "category": "P1.05",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 249,
+   "items": 228.093,
+   "expected_citations": 13.221863730390014
+  },
+  {
+   "category": "P1.05",
+   "year": 2023,
+   "type": "review",
+   "works": 761,
+   "items": 670.883,
+   "expected_citations": 28.39212405960226
+  },
+  {
+   "category": "P1.05",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 42,
+   "items": 34.398,
+   "expected_citations": 3.7025663149983967
+  },
+  {
+   "category": "P1.05",
+   "year": 2024,
+   "type": null,
+   "works": 176250,
+   "items": 156669.987,
+   "expected_citations": 4.011559494244162
+  },
+  {
+   "category": "P1.05",
+   "year": 2024,
+   "type": "article",
+   "works": 174922,
+   "items": 155484.495,
+   "expected_citations": 3.9691430484545
+  },
+  {
+   "category": "P1.05",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 304,
+   "items": 279.298,
+   "expected_citations": 6.103297815368373
+  },
+  {
+   "category": "P1.05",
+   "year": 2024,
+   "type": "review",
+   "works": 976,
+   "items": 862.139,
+   "expected_citations": 11.045742122435461
+  },
+  {
+   "category": "P1.05",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 48,
+   "items": 44.056,
+   "expected_citations": 2.7958845692158567
+  },
+  {
+   "category": "P1.06",
+   "year": 2021,
+   "type": null,
+   "works": 256810,
+   "items": 226396.036,
+   "expected_citations": 15.92804708327086
+  },
+  {
+   "category": "P1.06",
+   "year": 2021,
+   "type": "article",
+   "works": 253342,
+   "items": 223276.381,
+   "expected_citations": 15.478869729498333
+  },
+  {
+   "category": "P1.06",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 252,
+   "items": 223.736,
+   "expected_citations": 10.925063683310807
+  },
+  {
+   "category": "P1.06",
+   "year": 2021,
+   "type": "review",
+   "works": 3192,
+   "items": 2873.879,
+   "expected_citations": 51.25972434403722
+  },
+  {
+   "category": "P1.06",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 24,
+   "items": 22.04,
+   "expected_citations": 10.079236374584509
+  },
+  {
+   "category": "P1.06",
+   "year": 2022,
+   "type": null,
+   "works": 257545,
+   "items": 226447.198,
+   "expected_citations": 11.333968097983524
+  },
+  {
+   "category": "P1.06",
+   "year": 2022,
+   "type": "article",
+   "works": 254133,
+   "items": 223385.309,
+   "expected_citations": 10.95262292382602
+  },
+  {
+   "category": "P1.06",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 304,
+   "items": 272.513,
+   "expected_citations": 10.896273804337849
+  },
+  {
+   "category": "P1.06",
+   "year": 2022,
+   "type": "review",
+   "works": 3087,
+   "items": 2771.13,
+   "expected_citations": 42.062725769685564
+  },
+  {
+   "category": "P1.06",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 21,
+   "items": 18.246,
+   "expected_citations": 19.708076899126183
+  },
+  {
+   "category": "P1.06",
+   "year": 2023,
+   "type": null,
+   "works": 249516,
+   "items": 218916.853,
+   "expected_citations": 7.822207598799123
+  },
+  {
+   "category": "P1.06",
+   "year": 2023,
+   "type": "article",
+   "works": 245899,
+   "items": 215690.752,
+   "expected_citations": 7.593443533770726
+  },
+  {
+   "category": "P1.06",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 399,
+   "items": 349.408,
+   "expected_citations": 6.6226114288908215
+  },
+  {
+   "category": "P1.06",
+   "year": 2023,
+   "type": "review",
+   "works": 3182,
+   "items": 2844.007,
+   "expected_citations": 25.32345584479454
+  },
+  {
+   "category": "P1.06",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 36,
+   "items": 32.687,
+   "expected_citations": 7.448131100393715
+  },
+  {
+   "category": "P1.06",
+   "year": 2024,
+   "type": null,
+   "works": 264626,
+   "items": 232090.323,
+   "expected_citations": 4.098759848098684
+  },
+  {
+   "category": "P1.06",
+   "year": 2024,
+   "type": "article",
+   "works": 260494,
+   "items": 228410.015,
+   "expected_citations": 3.9927227642173224
+  },
+  {
+   "category": "P1.06",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 595,
+   "items": 554.744,
+   "expected_citations": 2.65576289566426
+  },
+  {
+   "category": "P1.06",
+   "year": 2024,
+   "type": "review",
+   "works": 3503,
+   "items": 3096.274,
+   "expected_citations": 12.188015607637142
+  },
+  {
+   "category": "P1.06",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 34,
+   "items": 29.291,
+   "expected_citations": 3.2066841426391917
+  },
+  {
+   "category": "P2.01",
+   "year": 2021,
+   "type": null,
+   "works": 71946,
+   "items": 64248.798,
+   "expected_citations": 13.225138027393564
+  },
+  {
+   "category": "P2.01",
+   "year": 2021,
+   "type": "article",
+   "works": 71696,
+   "items": 64024.95,
+   "expected_citations": 13.141728679205682
+  },
+  {
+   "category": "P2.01",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 40,
+   "items": 36.534,
+   "expected_citations": 9.775108178208988
+  },
+  {
+   "category": "P2.01",
+   "year": 2021,
+   "type": "review",
+   "works": 199,
+   "items": 177.796,
+   "expected_citations": 44.20861369415831
+  },
+  {
+   "category": "P2.01",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 11,
+   "items": 9.517,
+   "expected_citations": 8.767199100331856
+  },
+  {
+   "category": "P2.01",
+   "year": 2022,
+   "type": null,
+   "works": 77886,
+   "items": 69558.593,
+   "expected_citations": 10.223855318201927
+  },
+  {
+   "category": "P2.01",
+   "year": 2022,
+   "type": "article",
+   "works": 77533,
+   "items": 69249.188,
+   "expected_citations": 10.147431372069923
+  },
+  {
+   "category": "P2.01",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 43,
+   "items": 38.466,
+   "expected_citations": 11.028947044650987
+  },
+  {
+   "category": "P2.01",
+   "year": 2022,
+   "type": "review",
+   "works": 301,
+   "items": 261.939,
+   "expected_citations": 30.428334478993172
+  },
+  {
+   "category": "P2.01",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 9,
+   "items": 9,
+   "expected_citations": 6.777777777777778
+  },
+  {
+   "category": "P2.01",
+   "year": 2023,
+   "type": null,
+   "works": 84819,
+   "items": 75689.732,
+   "expected_citations": 6.9487630788920836
+  },
+  {
+   "category": "P2.01",
+   "year": 2023,
+   "type": "article",
+   "works": 84449,
+   "items": 75369.541,
+   "expected_citations": 6.893091259987426
+  },
+  {
+   "category": "P2.01",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 61,
+   "items": 52.645,
+   "expected_citations": 8.411722558894578
+  },
+  {
+   "category": "P2.01",
+   "year": 2023,
+   "type": "review",
+   "works": 300,
+   "items": 260.411,
+   "expected_citations": 22.842160705955628
+  },
+  {
+   "category": "P2.01",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 9,
+   "items": 7.135,
+   "expected_citations": 4.162380484046844
+  },
+  {
+   "category": "P2.01",
+   "year": 2024,
+   "type": null,
+   "works": 94885,
+   "items": 84660.637,
+   "expected_citations": 3.9059996010081828
+  },
+  {
+   "category": "P2.01",
+   "year": 2024,
+   "type": "article",
+   "works": 94378,
+   "items": 84206.094,
+   "expected_citations": 3.8799948588598325
+  },
+  {
+   "category": "P2.01",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 86,
+   "items": 77.954,
+   "expected_citations": 5.256721352090584
+  },
+  {
+   "category": "P2.01",
+   "year": 2024,
+   "type": "review",
+   "works": 408,
+   "items": 364.504,
+   "expected_citations": 9.700519105476051
+  },
+  {
+   "category": "P2.01",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 13,
+   "items": 12.084,
+   "expected_citations": 1.6166467530877886
+  },
+  {
+   "category": "P2.02",
+   "year": 2021,
+   "type": null,
+   "works": 141485,
+   "items": 127901.912,
+   "expected_citations": 12.50720093264976
+  },
+  {
+   "category": "P2.02",
+   "year": 2021,
+   "type": "article",
+   "works": 141222,
+   "items": 127674.261,
+   "expected_citations": 12.463064953211116
+  },
+  {
+   "category": "P2.02",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 34,
+   "items": 29.826,
+   "expected_citations": 16.645001296139153
+  },
+  {
+   "category": "P2.02",
+   "year": 2021,
+   "type": "review",
+   "works": 199,
+   "items": 170.836,
+   "expected_citations": 44.93745807610616
+  },
+  {
+   "category": "P2.02",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 30,
+   "items": 26.99,
+   "expected_citations": 11.446676096510275
+  },
+  {
+   "category": "P2.02",
+   "year": 2022,
+   "type": null,
+   "works": 148717,
+   "items": 134336.076,
+   "expected_citations": 9.688137217796127
+  },
+  {
+   "category": "P2.02",
+   "year": 2022,
+   "type": "article",
+   "works": 148417,
+   "items": 134075.708,
+   "expected_citations": 9.629995490096846
+  },
+  {
+   "category": "P2.02",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 45,
+   "items": 41.892,
+   "expected_citations": 11.857692458299239
+  },
+  {
+   "category": "P2.02",
+   "year": 2022,
+   "type": "review",
+   "works": 228,
+   "items": 196.426,
+   "expected_citations": 49.33290333833313
+  },
+  {
+   "category": "P2.02",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 27,
+   "items": 22.05,
+   "expected_citations": 5.935256485484343
+  },
+  {
+   "category": "P2.02",
+   "year": 2023,
+   "type": null,
+   "works": 153998,
+   "items": 138892.327,
+   "expected_citations": 6.910883071714869
+  },
+  {
+   "category": "P2.02",
+   "year": 2023,
+   "type": "article",
+   "works": 153596,
+   "items": 138547.329,
+   "expected_citations": 6.8836500195405
+  },
+  {
+   "category": "P2.02",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 71,
+   "items": 62.952,
+   "expected_citations": 5.438614951442016
+  },
+  {
+   "category": "P2.02",
+   "year": 2023,
+   "type": "review",
+   "works": 300,
+   "items": 255.166,
+   "expected_citations": 22.501614103679607
+  },
+  {
+   "category": "P2.02",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 31,
+   "items": 26.88,
+   "expected_citations": 2.7265481422992903
+  },
+  {
+   "category": "P2.02",
+   "year": 2024,
+   "type": null,
+   "works": 170892,
+   "items": 154194.642,
+   "expected_citations": 3.8031503799424784
+  },
+  {
+   "category": "P2.02",
+   "year": 2024,
+   "type": "article",
+   "works": 170420,
+   "items": 153767.73,
+   "expected_citations": 3.786613802635045
+  },
+  {
+   "category": "P2.02",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 90,
+   "items": 84.584,
+   "expected_citations": 4.636271715315411
+  },
+  {
+   "category": "P2.02",
+   "year": 2024,
+   "type": "review",
+   "works": 340,
+   "items": 305.77,
+   "expected_citations": 12.206128303631562
+  },
+  {
+   "category": "P2.02",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 42,
+   "items": 36.558,
+   "expected_citations": 1.1483101401894498
+  },
+  {
+   "category": "P2.03",
+   "year": 2021,
+   "type": null,
+   "works": 123408,
+   "items": 108507.386,
+   "expected_citations": 13.155459443945663
+  },
+  {
+   "category": "P2.03",
+   "year": 2021,
+   "type": "article",
+   "works": 123229,
+   "items": 108353.391,
+   "expected_citations": 13.113922099554962
+  },
+  {
+   "category": "P2.03",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 43,
+   "items": 36.557,
+   "expected_citations": 7.479675883844079
+  },
+  {
+   "category": "P2.03",
+   "year": 2021,
+   "type": "review",
+   "works": 122,
+   "items": 104.999,
+   "expected_citations": 58.51030908191972
+  },
+  {
+   "category": "P2.03",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 14,
+   "items": 12.439,
+   "expected_citations": 8.812999036012949
+  },
+  {
+   "category": "P2.03",
+   "year": 2022,
+   "type": null,
+   "works": 129005,
+   "items": 113454.918,
+   "expected_citations": 10.732930415071998
+  },
+  {
+   "category": "P2.03",
+   "year": 2022,
+   "type": "article",
+   "works": 128808,
+   "items": 113280.84,
+   "expected_citations": 10.703739209155307
+  },
+  {
+   "category": "P2.03",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 54,
+   "items": 48.621,
+   "expected_citations": 8.355261396761732
+  },
+  {
+   "category": "P2.03",
+   "year": 2022,
+   "type": "review",
+   "works": 114,
+   "items": 101.13,
+   "expected_citations": 45.50944788706928
+  },
+  {
+   "category": "P2.03",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 29,
+   "items": 24.328,
+   "expected_citations": 6.846642976876881
+  },
+  {
+   "category": "P2.03",
+   "year": 2023,
+   "type": null,
+   "works": 131372,
+   "items": 115648.688,
+   "expected_citations": 7.966301486972027
+  },
+  {
+   "category": "P2.03",
+   "year": 2023,
+   "type": "article",
+   "works": 131122,
+   "items": 115436.881,
+   "expected_citations": 7.934886228717392
+  },
+  {
+   "category": "P2.03",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 50,
+   "items": 44.688,
+   "expected_citations": 9.571623086891409
+  },
+  {
+   "category": "P2.03",
+   "year": 2023,
+   "type": "review",
+   "works": 170,
+   "items": 143.275,
+   "expected_citations": 33.15291422940636
+  },
+  {
+   "category": "P2.03",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 30,
+   "items": 23.844,
+   "expected_citations": 5.70694989982132
+  },
+  {
+   "category": "P2.03",
+   "year": 2024,
+   "type": null,
+   "works": 145169,
+   "items": 127937.432,
+   "expected_citations": 4.538730630136384
+  },
+  {
+   "category": "P2.03",
+   "year": 2024,
+   "type": "article",
+   "works": 144886,
+   "items": 127694.266,
+   "expected_citations": 4.525718238342682
+  },
+  {
+   "category": "P2.03",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 62,
+   "items": 56.86,
+   "expected_citations": 5.3918269147828095
+  },
+  {
+   "category": "P2.03",
+   "year": 2024,
+   "type": "review",
+   "works": 194,
+   "items": 165.644,
+   "expected_citations": 14.584340628909898
+  },
+  {
+   "category": "P2.03",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 27,
+   "items": 20.661,
+   "expected_citations": 2.075362580032367
+  },
+  {
+   "category": "P2.04",
+   "year": 2021,
+   "type": null,
+   "works": 33529,
+   "items": 28893.064,
+   "expected_citations": 20.95060017849242
+  },
+  {
+   "category": "P2.04",
+   "year": 2021,
+   "type": "article",
+   "works": 33394,
+   "items": 28781.076,
+   "expected_citations": 20.690479098535146
+  },
+  {
+   "category": "P2.04",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 8,
+   "items": 5.094,
+   "expected_citations": 3.6021427870224287
+  },
+  {
+   "category": "P2.04",
+   "year": 2021,
+   "type": "review",
+   "works": 126,
+   "items": 105.894,
+   "expected_citations": 92.17195634329471
+  },
+  {
+   "category": "P2.04",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 54
+  },
+  {
+   "category": "P2.04",
+   "year": 2022,
+   "type": null,
+   "works": 34676,
+   "items": 29953.361,
+   "expected_citations": 16.67222734056082
+  },
+  {
+   "category": "P2.04",
+   "year": 2022,
+   "type": "article",
+   "works": 34539,
+   "items": 29833.574,
+   "expected_citations": 16.535592435723398
+  },
+  {
+   "category": "P2.04",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 5,
+   "items": 4.211,
+   "expected_citations": 5.9499999996460975
+  },
+  {
+   "category": "P2.04",
+   "year": 2022,
+   "type": "review",
+   "works": 130,
+   "items": 113.577,
+   "expected_citations": 53.13039918257111
+  },
+  {
+   "category": "P2.04",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 7
+  },
+  {
+   "category": "P2.04",
+   "year": 2023,
+   "type": null,
+   "works": 35334,
+   "items": 30499.783,
+   "expected_citations": 12.056739184871892
+  },
+  {
+   "category": "P2.04",
+   "year": 2023,
+   "type": "article",
+   "works": 35178,
+   "items": 30365.381,
+   "expected_citations": 11.934549750933735
+  },
+  {
+   "category": "P2.04",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 10,
+   "items": 8.027,
+   "expected_citations": 4.705991187979543
+  },
+  {
+   "category": "P2.04",
+   "year": 2023,
+   "type": "review",
+   "works": 144,
+   "items": 124.375,
+   "expected_citations": 42.54072085360914
+  },
+  {
+   "category": "P2.04",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 1
+  },
+  {
+   "category": "P2.04",
+   "year": 2024,
+   "type": null,
+   "works": 39757,
+   "items": 34314.313,
+   "expected_citations": 6.869123475334341
+  },
+  {
+   "category": "P2.04",
+   "year": 2024,
+   "type": "article",
+   "works": 39581,
+   "items": 34165.979,
+   "expected_citations": 6.817111377767352
+  },
+  {
+   "category": "P2.04",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 8,
+   "items": 5.669,
+   "expected_citations": 1.5637745259194706
+  },
+  {
+   "category": "P2.04",
+   "year": 2024,
+   "type": "review",
+   "works": 164,
+   "items": 139.637,
+   "expected_citations": 19.862373426094734
+  },
+  {
+   "category": "P2.04",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 4,
+   "items": 3.028,
+   "expected_citations": 4.486238525608314
+  },
+  {
+   "category": "P2.05",
+   "year": 2021,
+   "type": null,
+   "works": 181512,
+   "items": 166122.817,
+   "expected_citations": 21.23677087986457
+  },
+  {
+   "category": "P2.05",
+   "year": 2021,
+   "type": "article",
+   "works": 181063,
+   "items": 165718.264,
+   "expected_citations": 21.023408534375484
+  },
+  {
+   "category": "P2.05",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 60,
+   "items": 55.965,
+   "expected_citations": 11.086692681196896
+  },
+  {
+   "category": "P2.05",
+   "year": 2021,
+   "type": "review",
+   "works": 379,
+   "items": 339.386,
+   "expected_citations": 127.30239279534037
+  },
+  {
+   "category": "P2.05",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 10,
+   "items": 9.202,
+   "expected_citations": 13.509607912188175
+  },
+  {
+   "category": "P2.05",
+   "year": 2022,
+   "type": null,
+   "works": 189600,
+   "items": 173586.101,
+   "expected_citations": 16.516617751132536
+  },
+  {
+   "category": "P2.05",
+   "year": 2022,
+   "type": "article",
+   "works": 189131,
+   "items": 173162.282,
+   "expected_citations": 16.3721414930813
+  },
+  {
+   "category": "P2.05",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 65,
+   "items": 61.129,
+   "expected_citations": 16.417775452555748
+  },
+  {
+   "category": "P2.05",
+   "year": 2022,
+   "type": "review",
+   "works": 390,
+   "items": 350.882,
+   "expected_citations": 88.07589586087857
+  },
+  {
+   "category": "P2.05",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 14,
+   "items": 11.808,
+   "expected_citations": 9.321162458549447
+  },
+  {
+   "category": "P2.05",
+   "year": 2023,
+   "type": null,
+   "works": 191855,
+   "items": 175745.366,
+   "expected_citations": 12.469307399661087
+  },
+  {
+   "category": "P2.05",
+   "year": 2023,
+   "type": "article",
+   "works": 191470,
+   "items": 175405.599,
+   "expected_citations": 12.367701347868762
+  },
+  {
+   "category": "P2.05",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 43,
+   "items": 38.202,
+   "expected_citations": 10.742604371376535
+  },
+  {
+   "category": "P2.05",
+   "year": 2023,
+   "type": "review",
+   "works": 332,
+   "items": 291.915,
+   "expected_citations": 73.98000620802365
+  },
+  {
+   "category": "P2.05",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 10,
+   "items": 9.649,
+   "expected_citations": 5.456196590844808
+  },
+  {
+   "category": "P2.05",
+   "year": 2024,
+   "type": null,
+   "works": 210930,
+   "items": 193663.827,
+   "expected_citations": 7.317742504689051
+  },
+  {
+   "category": "P2.05",
+   "year": 2024,
+   "type": "article",
+   "works": 210471,
+   "items": 193257.353,
+   "expected_citations": 7.254504630173763
+  },
+  {
+   "category": "P2.05",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 53,
+   "items": 43.899,
+   "expected_citations": 4.907323981000001
+  },
+  {
+   "category": "P2.05",
+   "year": 2024,
+   "type": "review",
+   "works": 387,
+   "items": 346.693,
+   "expected_citations": 43.00299120075694
+  },
+  {
+   "category": "P2.05",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 19,
+   "items": 15.882,
+   "expected_citations": 4.494687335453279
+  },
+  {
+   "category": "P2.06",
+   "year": 2021,
+   "type": null,
+   "works": 36430,
+   "items": 30387.492,
+   "expected_citations": 18.413226080628913
+  },
+  {
+   "category": "P2.06",
+   "year": 2021,
+   "type": "article",
+   "works": 35843,
+   "items": 29909.049,
+   "expected_citations": 18.01939639647465
+  },
+  {
+   "category": "P2.06",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 24,
+   "items": 20.796,
+   "expected_citations": 16.108679199388895
+  },
+  {
+   "category": "P2.06",
+   "year": 2021,
+   "type": "review",
+   "works": 558,
+   "items": 453.286,
+   "expected_citations": 44.62789507977014
+  },
+  {
+   "category": "P2.06",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 5,
+   "items": 4.362,
+   "expected_citations": 5.636207752382407
+  },
+  {
+   "category": "P2.06",
+   "year": 2022,
+   "type": null,
+   "works": 37619,
+   "items": 31564.222,
+   "expected_citations": 14.217927352354215
+  },
+  {
+   "category": "P2.06",
+   "year": 2022,
+   "type": "article",
+   "works": 37046,
+   "items": 31084.801,
+   "expected_citations": 13.8868112732978
+  },
+  {
+   "category": "P2.06",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 37,
+   "items": 30.227,
+   "expected_citations": 18.442738636084126
+  },
+  {
+   "category": "P2.06",
+   "year": 2022,
+   "type": "review",
+   "works": 529,
+   "items": 443.228,
+   "expected_citations": 37.20862322742497
+  },
+  {
+   "category": "P2.06",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 7,
+   "items": 5.966,
+   "expected_citations": 10.002391816730183
+  },
+  {
+   "category": "P2.06",
+   "year": 2023,
+   "type": null,
+   "works": 39334,
+   "items": 33084.142,
+   "expected_citations": 9.91058229763914
+  },
+  {
+   "category": "P2.06",
+   "year": 2023,
+   "type": "article",
+   "works": 38717,
+   "items": 32568.369,
+   "expected_citations": 9.778426100323493
+  },
+  {
+   "category": "P2.06",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 50,
+   "items": 45.865,
+   "expected_citations": 8.973917805962865
+  },
+  {
+   "category": "P2.06",
+   "year": 2023,
+   "type": "review",
+   "works": 559,
+   "items": 463.224,
+   "expected_citations": 19.394874149790777
+  },
+  {
+   "category": "P2.06",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 8,
+   "items": 6.683,
+   "expected_citations": 2.984792814018144
+  },
+  {
+   "category": "P2.06",
+   "year": 2024,
+   "type": null,
+   "works": 43853,
+   "items": 36934.876,
+   "expected_citations": 5.444231022254947
+  },
+  {
+   "category": "P2.06",
+   "year": 2024,
+   "type": "article",
+   "works": 43103,
+   "items": 36303.111,
+   "expected_citations": 5.351150543887061
+  },
+  {
+   "category": "P2.06",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 45,
+   "items": 38.413,
+   "expected_citations": 4.335081721320462
+  },
+  {
+   "category": "P2.06",
+   "year": 2024,
+   "type": "review",
+   "works": 699,
+   "items": 588.343,
+   "expected_citations": 11.272600381746743
+  },
+  {
+   "category": "P2.06",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 6,
+   "items": 5.009,
+   "expected_citations": 3.9742325488512362
+  },
+  {
+   "category": "P2.07",
+   "year": 2021,
+   "type": null,
+   "works": 155056,
+   "items": 137280.836,
+   "expected_citations": 16.78919593344012
+  },
+  {
+   "category": "P2.07",
+   "year": 2021,
+   "type": "article",
+   "works": 154554,
+   "items": 136849.031,
+   "expected_citations": 16.677882907224262
+  },
+  {
+   "category": "P2.07",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 98,
+   "items": 83.63,
+   "expected_citations": 18.477675711571546
+  },
+  {
+   "category": "P2.07",
+   "year": 2021,
+   "type": "review",
+   "works": 395,
+   "items": 339.871,
+   "expected_citations": 61.17760039673635
+  },
+  {
+   "category": "P2.07",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 9,
+   "items": 8.304,
+   "expected_citations": 17.45526612770317
+  },
+  {
+   "category": "P2.07",
+   "year": 2022,
+   "type": null,
+   "works": 165556,
+   "items": 146836.819,
+   "expected_citations": 12.687876891100773
+  },
+  {
+   "category": "P2.07",
+   "year": 2022,
+   "type": "article",
+   "works": 164967,
+   "items": 146335.257,
+   "expected_citations": 12.616859418107355
+  },
+  {
+   "category": "P2.07",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 133,
+   "items": 117.619,
+   "expected_citations": 22.177309142082084
+  },
+  {
+   "category": "P2.07",
+   "year": 2022,
+   "type": "review",
+   "works": 441,
+   "items": 370.632,
+   "expected_citations": 37.73560993140329
+  },
+  {
+   "category": "P2.07",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 15,
+   "items": 13.312,
+   "expected_citations": 12.14188353385577
+  },
+  {
+   "category": "P2.07",
+   "year": 2023,
+   "type": null,
+   "works": 172632,
+   "items": 152854.04,
+   "expected_citations": 8.819678697383363
+  },
+  {
+   "category": "P2.07",
+   "year": 2023,
+   "type": "article",
+   "works": 171964,
+   "items": 152273.035,
+   "expected_citations": 8.762029735399175
+  },
+  {
+   "category": "P2.07",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 163,
+   "items": 141.516,
+   "expected_citations": 12.354015391619239
+  },
+  {
+   "category": "P2.07",
+   "year": 2023,
+   "type": "review",
+   "works": 477,
+   "items": 416.367,
+   "expected_citations": 28.816684477197054
+  },
+  {
+   "category": "P2.07",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 28,
+   "items": 23.122,
+   "expected_citations": 6.7490948097770875
+  },
+  {
+   "category": "P2.07",
+   "year": 2024,
+   "type": null,
+   "works": 192544,
+   "items": 170254.348,
+   "expected_citations": 4.887823446555405
+  },
+  {
+   "category": "P2.07",
+   "year": 2024,
+   "type": "article",
+   "works": 191570,
+   "items": 169400.226,
+   "expected_citations": 4.8598250688281315
+  },
+  {
+   "category": "P2.07",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 235,
+   "items": 202.77,
+   "expected_citations": 5.979615890942387
+  },
+  {
+   "category": "P2.07",
+   "year": 2024,
+   "type": "review",
+   "works": 703,
+   "items": 620.46,
+   "expected_citations": 12.308569403901412
+  },
+  {
+   "category": "P2.07",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 36,
+   "items": 30.892,
+   "expected_citations": 2.209898685688825
+  },
+  {
+   "category": "P2.08",
+   "year": 2021,
+   "type": null,
+   "works": 6295,
+   "items": 5465.352,
+   "expected_citations": 20.738236773691302
+  },
+  {
+   "category": "P2.08",
+   "year": 2021,
+   "type": "article",
+   "works": 6247,
+   "items": 5422.985,
+   "expected_citations": 20.43223803089953
+  },
+  {
+   "category": "P2.08",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 6,
+   "items": 5.788,
+   "expected_citations": 5.1099476313624335
+  },
+  {
+   "category": "P2.08",
+   "year": 2021,
+   "type": "review",
+   "works": 42,
+   "items": 36.579,
+   "expected_citations": 68.57626725053889
+  },
+  {
+   "category": "P2.08",
+   "year": 2022,
+   "type": null,
+   "works": 6706,
+   "items": 5851.451,
+   "expected_citations": 15.527762503832358
+  },
+  {
+   "category": "P2.08",
+   "year": 2022,
+   "type": "article",
+   "works": 6658,
+   "items": 5812.818,
+   "expected_citations": 15.415136912778754
+  },
+  {
+   "category": "P2.08",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 6,
+   "items": 5.722,
+   "expected_citations": 2.2233009737054146
+  },
+  {
+   "category": "P2.08",
+   "year": 2022,
+   "type": "review",
+   "works": 42,
+   "items": 32.911,
+   "expected_citations": 37.7331566980153
+  },
+  {
+   "category": "P2.08",
+   "year": 2023,
+   "type": null,
+   "works": 6597,
+   "items": 5719.946,
+   "expected_citations": 10.44566844153791
+  },
+  {
+   "category": "P2.08",
+   "year": 2023,
+   "type": "article",
+   "works": 6552,
+   "items": 5682.509,
+   "expected_citations": 10.340341820496448
+  },
+  {
+   "category": "P2.08",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 1,
+   "items": 0.311,
+   "expected_citations": 2
+  },
+  {
+   "category": "P2.08",
+   "year": 2023,
+   "type": "review",
+   "works": 44,
+   "items": 37.126,
+   "expected_citations": 26.63769990083212
+  },
+  {
+   "category": "P2.08",
+   "year": 2024,
+   "type": null,
+   "works": 6989,
+   "items": 6073.369,
+   "expected_citations": 5.644781540497163
+  },
+  {
+   "category": "P2.08",
+   "year": 2024,
+   "type": "article",
+   "works": 6922,
+   "items": 6019.263,
+   "expected_citations": 5.593139293563162
+  },
+  {
+   "category": "P2.08",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 1,
+   "items": 0.75,
+   "expected_citations": 1
+  },
+  {
+   "category": "P2.08",
+   "year": 2024,
+   "type": "review",
+   "works": 66,
+   "items": 53.355,
+   "expected_citations": 11.536060445840356
+  },
+  {
+   "category": "P2.09",
+   "year": 2021,
+   "type": null,
+   "works": 3335,
+   "items": 2675.543,
+   "expected_citations": 19.848953847764406
+  },
+  {
+   "category": "P2.09",
+   "year": 2021,
+   "type": "article",
+   "works": 3231,
+   "items": 2585.074,
+   "expected_citations": 19.265306012404213
+  },
+  {
+   "category": "P2.09",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 11
+  },
+  {
+   "category": "P2.09",
+   "year": 2021,
+   "type": "review",
+   "works": 100,
+   "items": 86.47,
+   "expected_citations": 37.67220023389905
+  },
+  {
+   "category": "P2.09",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 3,
+   "items": 3,
+   "expected_citations": 12
+  },
+  {
+   "category": "P2.09",
+   "year": 2022,
+   "type": null,
+   "works": 3383,
+   "items": 2711.371,
+   "expected_citations": 14.992458228987717
+  },
+  {
+   "category": "P2.09",
+   "year": 2022,
+   "type": "article",
+   "works": 3287,
+   "items": 2631.318,
+   "expected_citations": 14.51824309276071
+  },
+  {
+   "category": "P2.09",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 3,
+   "items": 2.371,
+   "expected_citations": 4.327046326633287
+  },
+  {
+   "category": "P2.09",
+   "year": 2022,
+   "type": "review",
+   "works": 89,
+   "items": 74.739,
+   "expected_citations": 32.054419800185784
+  },
+  {
+   "category": "P2.09",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 4,
+   "items": 2.943,
+   "expected_citations": 14.281916797295487
+  },
+  {
+   "category": "P2.09",
+   "year": 2023,
+   "type": null,
+   "works": 3302,
+   "items": 2659.93,
+   "expected_citations": 10.578650955638802
+  },
+  {
+   "category": "P2.09",
+   "year": 2023,
+   "type": "article",
+   "works": 3220,
+   "items": 2594.139,
+   "expected_citations": 10.398105016182429
+  },
+  {
+   "category": "P2.09",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 3,
+   "items": 1.313,
+   "expected_citations": 1.964569496087962
+  },
+  {
+   "category": "P2.09",
+   "year": 2023,
+   "type": "review",
+   "works": 77,
+   "items": 62.477,
+   "expected_citations": 18.402785922576633
+  },
+  {
+   "category": "P2.09",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 6
+  },
+  {
+   "category": "P2.09",
+   "year": 2024,
+   "type": null,
+   "works": 3544,
+   "items": 2807.847,
+   "expected_citations": 5.707730442470818
+  },
+  {
+   "category": "P2.09",
+   "year": 2024,
+   "type": "article",
+   "works": 3446,
+   "items": 2725.404,
+   "expected_citations": 5.541352173262223
+  },
+  {
+   "category": "P2.09",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 2,
+   "items": 1.266,
+   "expected_citations": 5.159663870294049
+  },
+  {
+   "category": "P2.09",
+   "year": 2024,
+   "type": "review",
+   "works": 92,
+   "items": 77.177,
+   "expected_citations": 11.628815924355859
+  },
+  {
+   "category": "P2.09",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 4,
+   "items": 4,
+   "expected_citations": 5
+  },
+  {
+   "category": "P2.10",
+   "year": 2021,
+   "type": null,
+   "works": 29357,
+   "items": 24721.413,
+   "expected_citations": 23.04222985920259
+  },
+  {
+   "category": "P2.10",
+   "year": 2021,
+   "type": "article",
+   "works": 29228,
+   "items": 24615.707,
+   "expected_citations": 22.774896723260653
+  },
+  {
+   "category": "P2.10",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 6,
+   "items": 3.979,
+   "expected_citations": 18.804274701961123
+  },
+  {
+   "category": "P2.10",
+   "year": 2021,
+   "type": "review",
+   "works": 121,
+   "items": 99.727,
+   "expected_citations": 89.65921794588274
+  },
+  {
+   "category": "P2.10",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 0
+  },
+  {
+   "category": "P2.10",
+   "year": 2022,
+   "type": null,
+   "works": 30022,
+   "items": 25220.608,
+   "expected_citations": 17.174765515682928
+  },
+  {
+   "category": "P2.10",
+   "year": 2022,
+   "type": "article",
+   "works": 29879,
+   "items": 25104.605,
+   "expected_citations": 16.943039585461793
+  },
+  {
+   "category": "P2.10",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 7,
+   "items": 7,
+   "expected_citations": 2.857142857142857
+  },
+  {
+   "category": "P2.10",
+   "year": 2022,
+   "type": "review",
+   "works": 136,
+   "items": 109.003,
+   "expected_citations": 71.4634655148105
+  },
+  {
+   "category": "P2.10",
+   "year": 2023,
+   "type": null,
+   "works": 29688,
+   "items": 24949.174,
+   "expected_citations": 12.337767029459723
+  },
+  {
+   "category": "P2.10",
+   "year": 2023,
+   "type": "article",
+   "works": 29570,
+   "items": 24854.192,
+   "expected_citations": 12.196365778511712
+  },
+  {
+   "category": "P2.10",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 6,
+   "items": 5.353,
+   "expected_citations": 9.406593392827691
+  },
+  {
+   "category": "P2.10",
+   "year": 2023,
+   "type": "review",
+   "works": 112,
+   "items": 89.629,
+   "expected_citations": 51.72369163911572
+  },
+  {
+   "category": "P2.10",
+   "year": 2024,
+   "type": null,
+   "works": 31912,
+   "items": 26911.986,
+   "expected_citations": 6.931520733823921
+  },
+  {
+   "category": "P2.10",
+   "year": 2024,
+   "type": "article",
+   "works": 31781,
+   "items": 26803.7,
+   "expected_citations": 6.835833771908421
+  },
+  {
+   "category": "P2.10",
+   "year": 2024,
+   "type": "review",
+   "works": 131,
+   "items": 108.286,
+   "expected_citations": 30.61659744898502
+  },
+  {
+   "category": "P2.11",
+   "year": 2021,
+   "type": null,
+   "works": 91262,
+   "items": 79511.161,
+   "expected_citations": 14.807715244028122
+  },
+  {
+   "category": "P2.11",
+   "year": 2021,
+   "type": "article",
+   "works": 90530,
+   "items": 78874.337,
+   "expected_citations": 14.55312171192858
+  },
+  {
+   "category": "P2.11",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 32,
+   "items": 29.017,
+   "expected_citations": 4.444237950905638
+  },
+  {
+   "category": "P2.11",
+   "year": 2021,
+   "type": "review",
+   "works": 697,
+   "items": 604.806,
+   "expected_citations": 48.52933549239775
+  },
+  {
+   "category": "P2.11",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 3,
+   "items": 3,
+   "expected_citations": 10.333333333333334
+  },
+  {
+   "category": "P2.11",
+   "year": 2022,
+   "type": null,
+   "works": 95278,
+   "items": 83130.185,
+   "expected_citations": 11.249981322403219
+  },
+  {
+   "category": "P2.11",
+   "year": 2022,
+   "type": "article",
+   "works": 94492,
+   "items": 82456.839,
+   "expected_citations": 11.135333249398759
+  },
+  {
+   "category": "P2.11",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 28,
+   "items": 25.105,
+   "expected_citations": 9.343853010464098
+  },
+  {
+   "category": "P2.11",
+   "year": 2022,
+   "type": "review",
+   "works": 755,
+   "items": 646.319,
+   "expected_citations": 25.968712052947957
+  },
+  {
+   "category": "P2.11",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 3,
+   "items": 1.922,
+   "expected_citations": 5.203107586101418
+  },
+  {
+   "category": "P2.11",
+   "year": 2023,
+   "type": null,
+   "works": 99172,
+   "items": 86220.394,
+   "expected_citations": 7.66413265916549
+  },
+  {
+   "category": "P2.11",
+   "year": 2023,
+   "type": "article",
+   "works": 98351,
+   "items": 85515.308,
+   "expected_citations": 7.573658823966331
+  },
+  {
+   "category": "P2.11",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 21,
+   "items": 18.795,
+   "expected_citations": 3.8510529901287236
+  },
+  {
+   "category": "P2.11",
+   "year": 2023,
+   "type": "review",
+   "works": 794,
+   "items": 681.122,
+   "expected_citations": 19.154679873771286
+  },
+  {
+   "category": "P2.11",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 6,
+   "items": 5.169,
+   "expected_citations": 4.201188648300329
+  },
+  {
+   "category": "P2.11",
+   "year": 2024,
+   "type": null,
+   "works": 111196,
+   "items": 96859.203,
+   "expected_citations": 4.1291336037060535
+  },
+  {
+   "category": "P2.11",
+   "year": 2024,
+   "type": "article",
+   "works": 110301,
+   "items": 96099.166,
+   "expected_citations": 4.093911994881535
+  },
+  {
+   "category": "P2.11",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 42,
+   "items": 35.697,
+   "expected_citations": 2.746959016155991
+  },
+  {
+   "category": "P2.11",
+   "year": 2024,
+   "type": "review",
+   "works": 846,
+   "items": 717.856,
+   "expected_citations": 8.914769657477292
+  },
+  {
+   "category": "P2.11",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 7,
+   "items": 6.484,
+   "expected_citations": 3.9303482652237203
+  },
+  {
+   "category": "P3.01",
+   "year": 2021,
+   "type": null,
+   "works": 201415,
+   "items": 170135.748,
+   "expected_citations": 13.952039340798043
+  },
+  {
+   "category": "P3.01",
+   "year": 2021,
+   "type": "article",
+   "works": 197742,
+   "items": 166975.077,
+   "expected_citations": 13.420604832588475
+  },
+  {
+   "category": "P3.01",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 72,
+   "items": 59.831,
+   "expected_citations": 10.283433644173012
+  },
+  {
+   "category": "P3.01",
+   "year": 2021,
+   "type": "review",
+   "works": 3596,
+   "items": 3097.186,
+   "expected_citations": 42.67084134413787
+  },
+  {
+   "category": "P3.01",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 5,
+   "items": 3.654,
+   "expected_citations": 16.23180042955852
+  },
+  {
+   "category": "P3.01",
+   "year": 2022,
+   "type": null,
+   "works": 204728,
+   "items": 173157.867,
+   "expected_citations": 9.864833495000509
+  },
+  {
+   "category": "P3.01",
+   "year": 2022,
+   "type": "article",
+   "works": 200918,
+   "items": 169889.041,
+   "expected_citations": 9.529864405950047
+  },
+  {
+   "category": "P3.01",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 101,
+   "items": 84.086,
+   "expected_citations": 10.123564868894512
+  },
+  {
+   "category": "P3.01",
+   "year": 2022,
+   "type": "review",
+   "works": 3703,
+   "items": 3179.706,
+   "expected_citations": 27.765276897919406
+  },
+  {
+   "category": "P3.01",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 6,
+   "items": 5.034,
+   "expected_citations": 3.4418007666943065
+  },
+  {
+   "category": "P3.01",
+   "year": 2023,
+   "type": null,
+   "works": 204515,
+   "items": 172844.11,
+   "expected_citations": 6.722855169718029
+  },
+  {
+   "category": "P3.01",
+   "year": 2023,
+   "type": "article",
+   "works": 200691,
+   "items": 169548.348,
+   "expected_citations": 6.491535934126818
+  },
+  {
+   "category": "P3.01",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 69,
+   "items": 56.957,
+   "expected_citations": 5.16489933136093
+  },
+  {
+   "category": "P3.01",
+   "year": 2023,
+   "type": "review",
+   "works": 3747,
+   "items": 3231.997,
+   "expected_citations": 18.893346487430037
+  },
+  {
+   "category": "P3.01",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 8,
+   "items": 6.807,
+   "expected_citations": 2.834811871370157
+  },
+  {
+   "category": "P3.01",
+   "year": 2024,
+   "type": null,
+   "works": 218037,
+   "items": 184136.254,
+   "expected_citations": 3.425289738588263
+  },
+  {
+   "category": "P3.01",
+   "year": 2024,
+   "type": "article",
+   "works": 213882,
+   "items": 180550.667,
+   "expected_citations": 3.3250275638872417
+  },
+  {
+   "category": "P3.01",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 95,
+   "items": 78.589,
+   "expected_citations": 4.819287549123131
+  },
+  {
+   "category": "P3.01",
+   "year": 2024,
+   "type": "review",
+   "works": 4048,
+   "items": 3496.133,
+   "expected_citations": 8.561414849071344
+  },
+  {
+   "category": "P3.01",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 12,
+   "items": 10.866,
+   "expected_citations": 6.763631322207187
+  },
+  {
+   "category": "P3.02",
+   "year": 2021,
+   "type": null,
+   "works": 997712,
+   "items": 938788.559,
+   "expected_citations": 9.899257985023905
+  },
+  {
+   "category": "P3.02",
+   "year": 2021,
+   "type": "article",
+   "works": 969167,
+   "items": 911427.095,
+   "expected_citations": 9.427256933515253
+  },
+  {
+   "category": "P3.02",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 146,
+   "items": 130.543,
+   "expected_citations": 15.067061898598206
+  },
+  {
+   "category": "P3.02",
+   "year": 2021,
+   "type": "review",
+   "works": 28396,
+   "items": 27227.92,
+   "expected_citations": 25.673860758769493
+  },
+  {
+   "category": "P3.02",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 3,
+   "items": 3,
+   "expected_citations": 13.333333333333334
+  },
+  {
+   "category": "P3.02",
+   "year": 2022,
+   "type": null,
+   "works": 995843,
+   "items": 936749.447,
+   "expected_citations": 7.2158270588027404
+  },
+  {
+   "category": "P3.02",
+   "year": 2022,
+   "type": "article",
+   "works": 964628,
+   "items": 906831.148,
+   "expected_citations": 6.883711561260139
+  },
+  {
+   "category": "P3.02",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 153,
+   "items": 140.725,
+   "expected_citations": 11.153780218198403
+  },
+  {
+   "category": "P3.02",
+   "year": 2022,
+   "type": "review",
+   "works": 31053,
+   "items": 29769.658,
+   "expected_citations": 17.314518440504308
+  },
+  {
+   "category": "P3.02",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 9,
+   "items": 7.915,
+   "expected_citations": 5.1840828239293195
+  },
+  {
+   "category": "P3.02",
+   "year": 2023,
+   "type": null,
+   "works": 1016030,
+   "items": 956441.718,
+   "expected_citations": 4.787393759931134
+  },
+  {
+   "category": "P3.02",
+   "year": 2023,
+   "type": "article",
+   "works": 982908,
+   "items": 924700.192,
+   "expected_citations": 4.556628495035428
+  },
+  {
+   "category": "P3.02",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 151,
+   "items": 132.979,
+   "expected_citations": 8.065748805995751
+  },
+  {
+   "category": "P3.02",
+   "year": 2023,
+   "type": "review",
+   "works": 32954,
+   "items": 31595.87,
+   "expected_citations": 11.528002762461597
+  },
+  {
+   "category": "P3.02",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 17,
+   "items": 12.677,
+   "expected_citations": 2.998802796076117
+  },
+  {
+   "category": "P3.02",
+   "year": 2024,
+   "type": null,
+   "works": 1093012,
+   "items": 1028836.895,
+   "expected_citations": 2.4287414310275133
+  },
+  {
+   "category": "P3.02",
+   "year": 2024,
+   "type": "article",
+   "works": 1055535,
+   "items": 992812.993,
+   "expected_citations": 2.3197978748892534
+  },
+  {
+   "category": "P3.02",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 190,
+   "items": 172.83,
+   "expected_citations": 5.323950672280899
+  },
+  {
+   "category": "P3.02",
+   "year": 2024,
+   "type": "review",
+   "works": 37268,
+   "items": 35833.595,
+   "expected_citations": 5.432919726244777
+  },
+  {
+   "category": "P3.02",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 19,
+   "items": 17.478,
+   "expected_citations": 2.983228011467688
+  },
+  {
+   "category": "P3.03",
+   "year": 2021,
+   "type": null,
+   "works": 458134,
+   "items": 405604.395,
+   "expected_citations": 10.97726975112288
+  },
+  {
+   "category": "P3.03",
+   "year": 2021,
+   "type": "article",
+   "works": 447552,
+   "items": 395982.681,
+   "expected_citations": 10.460212808037305
+  },
+  {
+   "category": "P3.03",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 95,
+   "items": 82.828,
+   "expected_citations": 9.554566621909784
+  },
+  {
+   "category": "P3.03",
+   "year": 2021,
+   "type": "review",
+   "works": 10480,
+   "items": 9533.03,
+   "expected_citations": 32.46813153282309
+  },
+  {
+   "category": "P3.03",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 7,
+   "items": 5.856,
+   "expected_citations": 9.338154262489203
+  },
+  {
+   "category": "P3.03",
+   "year": 2022,
+   "type": null,
+   "works": 450992,
+   "items": 398794.821,
+   "expected_citations": 7.023965635782389
+  },
+  {
+   "category": "P3.03",
+   "year": 2022,
+   "type": "article",
+   "works": 439859,
+   "items": 388733.858,
+   "expected_citations": 6.6474380168644
+  },
+  {
+   "category": "P3.03",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 108,
+   "items": 96.288,
+   "expected_citations": 9.032874166872286
+  },
+  {
+   "category": "P3.03",
+   "year": 2022,
+   "type": "review",
+   "works": 11017,
+   "items": 9958.326,
+   "expected_citations": 21.706605791469244
+  },
+  {
+   "category": "P3.03",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 8,
+   "items": 6.35,
+   "expected_citations": 0.895878794095868
+  },
+  {
+   "category": "P3.03",
+   "year": 2023,
+   "type": null,
+   "works": 443431,
+   "items": 391312.529,
+   "expected_citations": 4.415389700089711
+  },
+  {
+   "category": "P3.03",
+   "year": 2023,
+   "type": "article",
+   "works": 432548,
+   "items": 381575.416,
+   "expected_citations": 4.154469613977128
+  },
+  {
+   "category": "P3.03",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 101,
+   "items": 86.96,
+   "expected_citations": 12.20282374932584
+  },
+  {
+   "category": "P3.03",
+   "year": 2023,
+   "type": "review",
+   "works": 10774,
+   "items": 9643.462,
+   "expected_citations": 14.66672868242119
+  },
+  {
+   "category": "P3.03",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 8,
+   "items": 6.691,
+   "expected_citations": 8.166481269530813
+  },
+  {
+   "category": "P3.03",
+   "year": 2024,
+   "type": null,
+   "works": 470600,
+   "items": 414972.628,
+   "expected_citations": 2.2785672467026385
+  },
+  {
+   "category": "P3.03",
+   "year": 2024,
+   "type": "article",
+   "works": 458625,
+   "items": 404158.159,
+   "expected_citations": 2.165284544980558
+  },
+  {
+   "category": "P3.03",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 112,
+   "items": 94.277,
+   "expected_citations": 3.1423314831010427
+  },
+  {
+   "category": "P3.03",
+   "year": 2024,
+   "type": "review",
+   "works": 11852,
+   "items": 10712.913,
+   "expected_citations": 6.5459580598473215
+  },
+  {
+   "category": "P3.03",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 11,
+   "items": 7.278,
+   "expected_citations": 0.42486726994714547
+  },
+  {
+   "category": "P3.04",
+   "year": 2021,
+   "type": null,
+   "works": 30368,
+   "items": 25635.247,
+   "expected_citations": 26.548525403603474
+  },
+  {
+   "category": "P3.04",
+   "year": 2021,
+   "type": "article",
+   "works": 30001,
+   "items": 25332.03,
+   "expected_citations": 26.029724331344937
+  },
+  {
+   "category": "P3.04",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 6,
+   "items": 4.269,
+   "expected_citations": 3.5867955204036566
+  },
+  {
+   "category": "P3.04",
+   "year": 2021,
+   "type": "review",
+   "works": 360,
+   "items": 297.947,
+   "expected_citations": 71.07611305224695
+  },
+  {
+   "category": "P3.04",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 0
+  },
+  {
+   "category": "P3.04",
+   "year": 2022,
+   "type": null,
+   "works": 31458,
+   "items": 26411.501,
+   "expected_citations": 19.905392039401306
+  },
+  {
+   "category": "P3.04",
+   "year": 2022,
+   "type": "article",
+   "works": 31059,
+   "items": 26081.43,
+   "expected_citations": 19.53205754473707
+  },
+  {
+   "category": "P3.04",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 5,
+   "items": 3.67,
+   "expected_citations": 8.26830389838026
+  },
+  {
+   "category": "P3.04",
+   "year": 2022,
+   "type": "review",
+   "works": 394,
+   "items": 326.401,
+   "expected_citations": 49.86797285780722
+  },
+  {
+   "category": "P3.04",
+   "year": 2023,
+   "type": null,
+   "works": 31738,
+   "items": 26571.712,
+   "expected_citations": 14.428478841578
+  },
+  {
+   "category": "P3.04",
+   "year": 2023,
+   "type": "article",
+   "works": 31340,
+   "items": 26244.267,
+   "expected_citations": 14.202819882558297
+  },
+  {
+   "category": "P3.04",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 4,
+   "items": 2.426,
+   "expected_citations": 6.331552171366927
+  },
+  {
+   "category": "P3.04",
+   "year": 2023,
+   "type": "review",
+   "works": 394,
+   "items": 325.019,
+   "expected_citations": 32.71019135427087
+  },
+  {
+   "category": "P3.04",
+   "year": 2024,
+   "type": null,
+   "works": 34291,
+   "items": 28586.533,
+   "expected_citations": 7.925150265178463
+  },
+  {
+   "category": "P3.04",
+   "year": 2024,
+   "type": "article",
+   "works": 33903,
+   "items": 28267.67,
+   "expected_citations": 7.803489717585912
+  },
+  {
+   "category": "P3.04",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 3,
+   "items": 3,
+   "expected_citations": 0.3333333333333333
+  },
+  {
+   "category": "P3.04",
+   "year": 2024,
+   "type": "review",
+   "works": 384,
+   "items": 315.244,
+   "expected_citations": 18.91627424083651
+  },
+  {
+   "category": "P3.04",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 1,
+   "items": 0.62,
+   "expected_citations": 3
+  },
+  {
+   "category": "P3.05",
+   "year": 2021,
+   "type": null,
+   "works": 4649,
+   "items": 3862.103,
+   "expected_citations": 8.135310060906768
+  },
+  {
+   "category": "P3.05",
+   "year": 2021,
+   "type": "article",
+   "works": 4608,
+   "items": 3829.733,
+   "expected_citations": 8.013134677406649
+  },
+  {
+   "category": "P3.05",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 3,
+   "items": 2.489,
+   "expected_citations": 2.205357142536407
+  },
+  {
+   "category": "P3.05",
+   "year": 2021,
+   "type": "review",
+   "works": 38,
+   "items": 29.881,
+   "expected_citations": 24.287965143916797
+  },
+  {
+   "category": "P3.05",
+   "year": 2022,
+   "type": null,
+   "works": 4525,
+   "items": 3812.528,
+   "expected_citations": 5.159070574770825
+  },
+  {
+   "category": "P3.05",
+   "year": 2022,
+   "type": "article",
+   "works": 4473,
+   "items": 3770.577,
+   "expected_citations": 5.053098381726581
+  },
+  {
+   "category": "P3.05",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 3,
+   "items": 2.224,
+   "expected_citations": 1.605504580518732
+  },
+  {
+   "category": "P3.05",
+   "year": 2022,
+   "type": "review",
+   "works": 48,
+   "items": 39.053,
+   "expected_citations": 15.526766592264375
+  },
+  {
+   "category": "P3.05",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 0.674,
+   "expected_citations": 9
+  },
+  {
+   "category": "P3.05",
+   "year": 2023,
+   "type": null,
+   "works": 4452,
+   "items": 3724.15,
+   "expected_citations": 3.9155894370857807
+  },
+  {
+   "category": "P3.05",
+   "year": 2023,
+   "type": "article",
+   "works": 4393,
+   "items": 3676.831,
+   "expected_citations": 3.8499619028171566
+  },
+  {
+   "category": "P3.05",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 3,
+   "items": 3,
+   "expected_citations": 3.3333333333333335
+  },
+  {
+   "category": "P3.05",
+   "year": 2023,
+   "type": "review",
+   "works": 55,
+   "items": 43.319,
+   "expected_citations": 9.616588189610157
+  },
+  {
+   "category": "P3.05",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 0
+  },
+  {
+   "category": "P3.05",
+   "year": 2024,
+   "type": null,
+   "works": 4724,
+   "items": 3972.932,
+   "expected_citations": 2.0699382244777977
+  },
+  {
+   "category": "P3.05",
+   "year": 2024,
+   "type": "article",
+   "works": 4674,
+   "items": 3934.845,
+   "expected_citations": 2.00472097134296
+  },
+  {
+   "category": "P3.05",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 3,
+   "items": 2.23,
+   "expected_citations": 81.28676489941215
+  },
+  {
+   "category": "P3.05",
+   "year": 2024,
+   "type": "review",
+   "works": 47,
+   "items": 35.857,
+   "expected_citations": 4.301144888859341
+  },
+  {
+   "category": "P4.01",
+   "year": 2021,
+   "type": null,
+   "works": 144838,
+   "items": 128845.3,
+   "expected_citations": 11.70137042064008
+  },
+  {
+   "category": "P4.01",
+   "year": 2021,
+   "type": "article",
+   "works": 144038,
+   "items": 128134.756,
+   "expected_citations": 11.49098766337707
+  },
+  {
+   "category": "P4.01",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 128,
+   "items": 105.683,
+   "expected_citations": 10.706816844853643
+  },
+  {
+   "category": "P4.01",
+   "year": 2021,
+   "type": "review",
+   "works": 669,
+   "items": 602.587,
+   "expected_citations": 56.61728018113354
+  },
+  {
+   "category": "P4.01",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 3,
+   "items": 2.274,
+   "expected_citations": 10.24537033165469
+  },
+  {
+   "category": "P4.01",
+   "year": 2022,
+   "type": null,
+   "works": 153544,
+   "items": 136330.88,
+   "expected_citations": 8.607997784001029
+  },
+  {
+   "category": "P4.01",
+   "year": 2022,
+   "type": "article",
+   "works": 152580,
+   "items": 135461.125,
+   "expected_citations": 8.434487526351024
+  },
+  {
+   "category": "P4.01",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 160,
+   "items": 141.011,
+   "expected_citations": 8.18553145593207
+  },
+  {
+   "category": "P4.01",
+   "year": 2022,
+   "type": "review",
+   "works": 797,
+   "items": 722.193,
+   "expected_citations": 41.22671694339587
+  },
+  {
+   "category": "P4.01",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 7,
+   "items": 6.552,
+   "expected_citations": 9.594736842919255
+  },
+  {
+   "category": "P4.01",
+   "year": 2023,
+   "type": null,
+   "works": 157264,
+   "items": 140112.866,
+   "expected_citations": 5.723357651445645
+  },
+  {
+   "category": "P4.01",
+   "year": 2023,
+   "type": "article",
+   "works": 156169,
+   "items": 139145.277,
+   "expected_citations": 5.622483743890115
+  },
+  {
+   "category": "P4.01",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 199,
+   "items": 169.681,
+   "expected_citations": 6.607763604171849
+  },
+  {
+   "category": "P4.01",
+   "year": 2023,
+   "type": "review",
+   "works": 882,
+   "items": 785.227,
+   "expected_citations": 23.432380061300726
+  },
+  {
+   "category": "P4.01",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 14,
+   "items": 12.68,
+   "expected_citations": 4.181866949917403
+  },
+  {
+   "category": "P4.01",
+   "year": 2024,
+   "type": null,
+   "works": 175345,
+   "items": 156141.229,
+   "expected_citations": 2.931906767578341
+  },
+  {
+   "category": "P4.01",
+   "year": 2024,
+   "type": "article",
+   "works": 174062,
+   "items": 154999.468,
+   "expected_citations": 2.8828675544647755
+  },
+  {
+   "category": "P4.01",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 268,
+   "items": 238.306,
+   "expected_citations": 3.4588170658170503
+  },
+  {
+   "category": "P4.01",
+   "year": 2024,
+   "type": "review",
+   "works": 1006,
+   "items": 895.6,
+   "expected_citations": 11.29498326705789
+  },
+  {
+   "category": "P4.01",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 9,
+   "items": 7.854,
+   "expected_citations": 1.0871567668466229
+  },
+  {
+   "category": "P4.02",
+   "year": 2021,
+   "type": null,
+   "works": 28188,
+   "items": 25272.204,
+   "expected_citations": 7.824174429327101
+  },
+  {
+   "category": "P4.02",
+   "year": 2021,
+   "type": "article",
+   "works": 27966,
+   "items": 25067.25,
+   "expected_citations": 7.704148371374383
+  },
+  {
+   "category": "P4.02",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 12,
+   "items": 10.476,
+   "expected_citations": 3.0073698391938013
+  },
+  {
+   "category": "P4.02",
+   "year": 2021,
+   "type": "review",
+   "works": 208,
+   "items": 192.479,
+   "expected_citations": 23.79391458909994
+  },
+  {
+   "category": "P4.02",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 0.5
+  },
+  {
+   "category": "P4.02",
+   "year": 2022,
+   "type": null,
+   "works": 28147,
+   "items": 25178.796,
+   "expected_citations": 5.724539622956306
+  },
+  {
+   "category": "P4.02",
+   "year": 2022,
+   "type": "article",
+   "works": 27956,
+   "items": 24999.214,
+   "expected_citations": 5.651840688035067
+  },
+  {
+   "category": "P4.02",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 11,
+   "items": 9.682,
+   "expected_citations": 3.726506237213892
+  },
+  {
+   "category": "P4.02",
+   "year": 2022,
+   "type": "review",
+   "works": 180,
+   "items": 169.9,
+   "expected_citations": 16.535357151557513
+  },
+  {
+   "category": "P4.02",
+   "year": 2023,
+   "type": null,
+   "works": 28513,
+   "items": 25582.641,
+   "expected_citations": 3.7047506010025764
+  },
+  {
+   "category": "P4.02",
+   "year": 2023,
+   "type": "article",
+   "works": 28284,
+   "items": 25370.77,
+   "expected_citations": 3.6514283187886556
+  },
+  {
+   "category": "P4.02",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 16,
+   "items": 13.009,
+   "expected_citations": 6.620037994121115
+  },
+  {
+   "category": "P4.02",
+   "year": 2023,
+   "type": "review",
+   "works": 212,
+   "items": 197.862,
+   "expected_citations": 10.363963470331218
+  },
+  {
+   "category": "P4.02",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 1
+  },
+  {
+   "category": "P4.02",
+   "year": 2024,
+   "type": null,
+   "works": 30411,
+   "items": 27350.739,
+   "expected_citations": 1.9708628037943796
+  },
+  {
+   "category": "P4.02",
+   "year": 2024,
+   "type": "article",
+   "works": 30121,
+   "items": 27081.443,
+   "expected_citations": 1.9486715758848863
+  },
+  {
+   "category": "P4.02",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 35,
+   "items": 29.742,
+   "expected_citations": 3.039202982141686
+  },
+  {
+   "category": "P4.02",
+   "year": 2024,
+   "type": "review",
+   "works": 252,
+   "items": 237.008,
+   "expected_citations": 4.38441236659724
+  },
+  {
+   "category": "P4.02",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 3,
+   "items": 2.545,
+   "expected_citations": 0.8571428772138088
+  },
+  {
+   "category": "P4.03",
+   "year": 2021,
+   "type": null,
+   "works": 16733,
+   "items": 14295.637,
+   "expected_citations": 6.790787685604148
+  },
+  {
+   "category": "P4.03",
+   "year": 2021,
+   "type": "article",
+   "works": 16630,
+   "items": 14209.997,
+   "expected_citations": 6.701017045073078
+  },
+  {
+   "category": "P4.03",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 3,
+   "items": 2.296,
+   "expected_citations": 5.919354834941746
+  },
+  {
+   "category": "P4.03",
+   "year": 2021,
+   "type": "review",
+   "works": 100,
+   "items": 83.343,
+   "expected_citations": 22.120675655196457
+  },
+  {
+   "category": "P4.03",
+   "year": 2022,
+   "type": null,
+   "works": 16271,
+   "items": 13925.755,
+   "expected_citations": 5.080538447533885
+  },
+  {
+   "category": "P4.03",
+   "year": 2022,
+   "type": "article",
+   "works": 16159,
+   "items": 13825.537,
+   "expected_citations": 5.040057388524491
+  },
+  {
+   "category": "P4.03",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 2,
+   "items": 1.728,
+   "expected_citations": 3
+  },
+  {
+   "category": "P4.03",
+   "year": 2022,
+   "type": "review",
+   "works": 110,
+   "items": 98.49,
+   "expected_citations": 10.799569816120865
+  },
+  {
+   "category": "P4.03",
+   "year": 2023,
+   "type": null,
+   "works": 16868,
+   "items": 14440.187,
+   "expected_citations": 3.286096908255243
+  },
+  {
+   "category": "P4.03",
+   "year": 2023,
+   "type": "article",
+   "works": 16762,
+   "items": 14354.03,
+   "expected_citations": 3.225606272462585
+  },
+  {
+   "category": "P4.03",
+   "year": 2023,
+   "type": "review",
+   "works": 106,
+   "items": 86.157,
+   "expected_citations": 13.363996623119869
+  },
+  {
+   "category": "P4.03",
+   "year": 2024,
+   "type": null,
+   "works": 18329,
+   "items": 15753.919,
+   "expected_citations": 1.6396179052281736
+  },
+  {
+   "category": "P4.03",
+   "year": 2024,
+   "type": "article",
+   "works": 18206,
+   "items": 15653.543,
+   "expected_citations": 1.62670240554527
+  },
+  {
+   "category": "P4.03",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 4,
+   "items": 4,
+   "expected_citations": 1.25
+  },
+  {
+   "category": "P4.03",
+   "year": 2024,
+   "type": "review",
+   "works": 119,
+   "items": 96.376,
+   "expected_citations": 3.7535515584609382
+  },
+  {
+   "category": "P4.04",
+   "year": 2021,
+   "type": null,
+   "works": 1139,
+   "items": 962.793,
+   "expected_citations": 9.619686751940874
+  },
+  {
+   "category": "P4.04",
+   "year": 2021,
+   "type": "article",
+   "works": 1128,
+   "items": 954.168,
+   "expected_citations": 9.326706172917241
+  },
+  {
+   "category": "P4.04",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 1,
+   "items": 0.255,
+   "expected_citations": 4
+  },
+  {
+   "category": "P4.04",
+   "year": 2021,
+   "type": "review",
+   "works": 10,
+   "items": 8.37,
+   "expected_citations": 43.191232420883416
+  },
+  {
+   "category": "P4.04",
+   "year": 2022,
+   "type": null,
+   "works": 1050,
+   "items": 894.265,
+   "expected_citations": 7.2564162863836446
+  },
+  {
+   "category": "P4.04",
+   "year": 2022,
+   "type": "article",
+   "works": 1034,
+   "items": 880.746,
+   "expected_citations": 7.060674636099171
+  },
+  {
+   "category": "P4.04",
+   "year": 2022,
+   "type": "review",
+   "works": 16,
+   "items": 13.519,
+   "expected_citations": 20.008704416749342
+  },
+  {
+   "category": "P4.04",
+   "year": 2023,
+   "type": null,
+   "works": 932,
+   "items": 782.232,
+   "expected_citations": 5.308120737146346
+  },
+  {
+   "category": "P4.04",
+   "year": 2023,
+   "type": "article",
+   "works": 917,
+   "items": 768.861,
+   "expected_citations": 5.059869398809293
+  },
+  {
+   "category": "P4.04",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 7
+  },
+  {
+   "category": "P4.04",
+   "year": 2023,
+   "type": "review",
+   "works": 14,
+   "items": 12.371,
+   "expected_citations": 20.599946754337335
+  },
+  {
+   "category": "P4.04",
+   "year": 2024,
+   "type": null,
+   "works": 1000,
+   "items": 833.207,
+   "expected_citations": 2.521578082880713
+  },
+  {
+   "category": "P4.04",
+   "year": 2024,
+   "type": "article",
+   "works": 988,
+   "items": 823.051,
+   "expected_citations": 2.4592918772917636
+  },
+  {
+   "category": "P4.04",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 1
+  },
+  {
+   "category": "P4.04",
+   "year": 2024,
+   "type": "review",
+   "works": 11,
+   "items": 9.155,
+   "expected_citations": 8.28716085035603
+  },
+  {
+   "category": "P5.01",
+   "year": 2021,
+   "type": null,
+   "works": 162592,
+   "items": 138322.054,
+   "expected_citations": 9.346659294189447
+  },
+  {
+   "category": "P5.01",
+   "year": 2021,
+   "type": "article",
+   "works": 159048,
+   "items": 135177.786,
+   "expected_citations": 8.666985848308014
+  },
+  {
+   "category": "P5.01",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 40,
+   "items": 33.253,
+   "expected_citations": 8.525033571091972
+  },
+  {
+   "category": "P5.01",
+   "year": 2021,
+   "type": "review",
+   "works": 3503,
+   "items": 3110.679,
+   "expected_citations": 38.88761060934768
+  },
+  {
+   "category": "P5.01",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 1,
+   "items": 0.337,
+   "expected_citations": 44
+  },
+  {
+   "category": "P5.01",
+   "year": 2022,
+   "type": null,
+   "works": 162162,
+   "items": 137518.411,
+   "expected_citations": 5.88941530291154
+  },
+  {
+   "category": "P5.01",
+   "year": 2022,
+   "type": "article",
+   "works": 158387,
+   "items": 134140.073,
+   "expected_citations": 5.4300275632534944
+  },
+  {
+   "category": "P5.01",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 51,
+   "items": 45.567,
+   "expected_citations": 8.331745270272787
+  },
+  {
+   "category": "P5.01",
+   "year": 2022,
+   "type": "review",
+   "works": 3723,
+   "items": 3331.771,
+   "expected_citations": 24.350738986657166
+  },
+  {
+   "category": "P5.01",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 8
+  },
+  {
+   "category": "P5.01",
+   "year": 2023,
+   "type": null,
+   "works": 164981,
+   "items": 139345.143,
+   "expected_citations": 3.5450688617299795
+  },
+  {
+   "category": "P5.01",
+   "year": 2023,
+   "type": "article",
+   "works": 160962,
+   "items": 135766.491,
+   "expected_citations": 3.272580738962934
+  },
+  {
+   "category": "P5.01",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 40,
+   "items": 35.45,
+   "expected_citations": 3.3011941313529642
+  },
+  {
+   "category": "P5.01",
+   "year": 2023,
+   "type": "review",
+   "works": 3974,
+   "items": 3539.566,
+   "expected_citations": 13.999629781335958
+  },
+  {
+   "category": "P5.01",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 5,
+   "items": 3.637,
+   "expected_citations": 3.214332952431401
+  },
+  {
+   "category": "P5.01",
+   "year": 2024,
+   "type": null,
+   "works": 178538,
+   "items": 150650.09,
+   "expected_citations": 1.7028840660363775
+  },
+  {
+   "category": "P5.01",
+   "year": 2024,
+   "type": "article",
+   "works": 174058,
+   "items": 146658.675,
+   "expected_citations": 1.5803278942190908
+  },
+  {
+   "category": "P5.01",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 38,
+   "items": 32.589,
+   "expected_citations": 3.0104083495381286
+  },
+  {
+   "category": "P5.01",
+   "year": 2024,
+   "type": "review",
+   "works": 4440,
+   "items": 3957.389,
+   "expected_citations": 6.23384201751658
+  },
+  {
+   "category": "P5.01",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 2,
+   "items": 1.438,
+   "expected_citations": 2.0869565217391304
+  },
+  {
+   "category": "P5.02",
+   "year": 2021,
+   "type": null,
+   "works": 321756,
+   "items": 287454.455,
+   "expected_citations": 8.134196537033603
+  },
+  {
+   "category": "P5.02",
+   "year": 2021,
+   "type": "article",
+   "works": 320180,
+   "items": 286042.916,
+   "expected_citations": 7.99315765424986
+  },
+  {
+   "category": "P5.02",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 54,
+   "items": 45.213,
+   "expected_citations": 5.62760454856585
+  },
+  {
+   "category": "P5.02",
+   "year": 2021,
+   "type": "review",
+   "works": 1507,
+   "items": 1354.219,
+   "expected_citations": 37.95857133702614
+  },
+  {
+   "category": "P5.02",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 15,
+   "items": 12.107,
+   "expected_citations": 13.731124299363616
+  },
+  {
+   "category": "P5.02",
+   "year": 2022,
+   "type": null,
+   "works": 351554,
+   "items": 315155.853,
+   "expected_citations": 6.06013733498602
+  },
+  {
+   "category": "P5.02",
+   "year": 2022,
+   "type": "article",
+   "works": 349669,
+   "items": 313465.474,
+   "expected_citations": 5.957371518020983
+  },
+  {
+   "category": "P5.02",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 64,
+   "items": 56.441,
+   "expected_citations": 7.177945946031801
+  },
+  {
+   "category": "P5.02",
+   "year": 2022,
+   "type": "review",
+   "works": 1806,
+   "items": 1620.48,
+   "expected_citations": 25.870665524991953
+  },
+  {
+   "category": "P5.02",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 15,
+   "items": 13.458,
+   "expected_citations": 9.61727899103625
+  },
+  {
+   "category": "P5.02",
+   "year": 2023,
+   "type": null,
+   "works": 400744,
+   "items": 360941.51,
+   "expected_citations": 3.6913856828108558
+  },
+  {
+   "category": "P5.02",
+   "year": 2023,
+   "type": "article",
+   "works": 398311,
+   "items": 358724.26,
+   "expected_citations": 3.626131405562879
+  },
+  {
+   "category": "P5.02",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 63,
+   "items": 56.305,
+   "expected_citations": 16.05931827343877
+  },
+  {
+   "category": "P5.02",
+   "year": 2023,
+   "type": "review",
+   "works": 2352,
+   "items": 2143.561,
+   "expected_citations": 14.251241208057593
+  },
+  {
+   "category": "P5.02",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 18,
+   "items": 17.384,
+   "expected_citations": 8.075650119366506
+  },
+  {
+   "category": "P5.02",
+   "year": 2024,
+   "type": null,
+   "works": 460913,
+   "items": 415402.996,
+   "expected_citations": 1.7774966821593259
+  },
+  {
+   "category": "P5.02",
+   "year": 2024,
+   "type": "article",
+   "works": 457775,
+   "items": 412565.52,
+   "expected_citations": 1.7518220312126762
+  },
+  {
+   "category": "P5.02",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 72,
+   "items": 62.352,
+   "expected_citations": 3.7832055956411104
+  },
+  {
+   "category": "P5.02",
+   "year": 2024,
+   "type": "review",
+   "works": 3034,
+   "items": 2748.032,
+   "expected_citations": 5.580616956663351
+  },
+  {
+   "category": "P5.02",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 32,
+   "items": 27.091,
+   "expected_citations": 2.379796077590829
+  },
+  {
+   "category": "P5.03",
+   "year": 2021,
+   "type": null,
+   "works": 244362,
+   "items": 218474.2,
+   "expected_citations": 4.720692642724275
+  },
+  {
+   "category": "P5.03",
+   "year": 2021,
+   "type": "article",
+   "works": 243057,
+   "items": 217306.394,
+   "expected_citations": 4.559543838842525
+  },
+  {
+   "category": "P5.03",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 32,
+   "items": 28.975,
+   "expected_citations": 18.549223047813058
+  },
+  {
+   "category": "P5.03",
+   "year": 2021,
+   "type": "review",
+   "works": 1273,
+   "items": 1138.831,
+   "expected_citations": 35.11852073576522
+  },
+  {
+   "category": "P5.03",
+   "year": 2022,
+   "type": null,
+   "works": 261949,
+   "items": 234243.649,
+   "expected_citations": 3.1423006912285625
+  },
+  {
+   "category": "P5.03",
+   "year": 2022,
+   "type": "article",
+   "works": 260517,
+   "items": 232932,
+   "expected_citations": 3.016331468713905
+  },
+  {
+   "category": "P5.03",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 21,
+   "items": 20.358,
+   "expected_citations": 5.1317555649595805
+  },
+  {
+   "category": "P5.03",
+   "year": 2022,
+   "type": "review",
+   "works": 1407,
+   "items": 1288.464,
+   "expected_citations": 25.880382111899706
+  },
+  {
+   "category": "P5.03",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 4,
+   "items": 2.829,
+   "expected_citations": 4.758957139797488
+  },
+  {
+   "category": "P5.03",
+   "year": 2023,
+   "type": null,
+   "works": 296579,
+   "items": 265659.825,
+   "expected_citations": 2.1337878522037226
+  },
+  {
+   "category": "P5.03",
+   "year": 2023,
+   "type": "article",
+   "works": 294435,
+   "items": 263691.305,
+   "expected_citations": 2.0442225902472693
+  },
+  {
+   "category": "P5.03",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 33,
+   "items": 27.55,
+   "expected_citations": 5.788477265783142
+  },
+  {
+   "category": "P5.03",
+   "year": 2023,
+   "type": "review",
+   "works": 2107,
+   "items": 1937.52,
+   "expected_citations": 14.271523812069118
+  },
+  {
+   "category": "P5.03",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 4,
+   "items": 3.451,
+   "expected_citations": 2.0738636405343835
+  },
+  {
+   "category": "P5.03",
+   "year": 2024,
+   "type": null,
+   "works": 345536,
+   "items": 310151.45,
+   "expected_citations": 1.0153088330557476
+  },
+  {
+   "category": "P5.03",
+   "year": 2024,
+   "type": "article",
+   "works": 342735,
+   "items": 307579.72,
+   "expected_citations": 0.9727554571659128
+  },
+  {
+   "category": "P5.03",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 36,
+   "items": 31.501,
+   "expected_citations": 3.7032585404991396
+  },
+  {
+   "category": "P5.03",
+   "year": 2024,
+   "type": "review",
+   "works": 2756,
+   "items": 2531.618,
+   "expected_citations": 6.148241267343709
+  },
+  {
+   "category": "P5.03",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 9,
+   "items": 8.611,
+   "expected_citations": 2.090322582252812
+  },
+  {
+   "category": "P5.04",
+   "year": 2021,
+   "type": null,
+   "works": 139523,
+   "items": 110748.881,
+   "expected_citations": 5.591619908228937
+  },
+  {
+   "category": "P5.04",
+   "year": 2021,
+   "type": "article",
+   "works": 138528,
+   "items": 109914.634,
+   "expected_citations": 5.3752183308468195
+  },
+  {
+   "category": "P5.04",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 30,
+   "items": 21.814,
+   "expected_citations": 4.338136717027405
+  },
+  {
+   "category": "P5.04",
+   "year": 2021,
+   "type": "review",
+   "works": 964,
+   "items": 811.433,
+   "expected_citations": 34.94416567493491
+  },
+  {
+   "category": "P5.04",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 1
+  },
+  {
+   "category": "P5.04",
+   "year": 2022,
+   "type": null,
+   "works": 139018,
+   "items": 110237.224,
+   "expected_citations": 3.8747924978451684
+  },
+  {
+   "category": "P5.04",
+   "year": 2022,
+   "type": "article",
+   "works": 138021,
+   "items": 109398.415,
+   "expected_citations": 3.7307952328829366
+  },
+  {
+   "category": "P5.04",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 24,
+   "items": 20.2,
+   "expected_citations": 6.1546338482870295
+  },
+  {
+   "category": "P5.04",
+   "year": 2022,
+   "type": "review",
+   "works": 972,
+   "items": 818.327,
+   "expected_citations": 23.067083461121378
+  },
+  {
+   "category": "P5.04",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 0.281,
+   "expected_citations": 9
+  },
+  {
+   "category": "P5.04",
+   "year": 2023,
+   "type": null,
+   "works": 146761,
+   "items": 116569.188,
+   "expected_citations": 2.3803480181617864
+  },
+  {
+   "category": "P5.04",
+   "year": 2023,
+   "type": "article",
+   "works": 145654,
+   "items": 115644.412,
+   "expected_citations": 2.2832200010762334
+  },
+  {
+   "category": "P5.04",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 29,
+   "items": 22.341,
+   "expected_citations": 10.722166605815508
+  },
+  {
+   "category": "P5.04",
+   "year": 2023,
+   "type": "review",
+   "works": 1073,
+   "items": 898.234,
+   "expected_citations": 14.672963893135327
+  },
+  {
+   "category": "P5.04",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 5,
+   "items": 4.202,
+   "expected_citations": 3.4057633081071743
+  },
+  {
+   "category": "P5.04",
+   "year": 2024,
+   "type": null,
+   "works": 162574,
+   "items": 129129.411,
+   "expected_citations": 1.1523330646369734
+  },
+  {
+   "category": "P5.04",
+   "year": 2024,
+   "type": "article",
+   "works": 161277,
+   "items": 128042.457,
+   "expected_citations": 1.116969076420312
+  },
+  {
+   "category": "P5.04",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 38,
+   "items": 28.68,
+   "expected_citations": 1.9897930143662321
+  },
+  {
+   "category": "P5.04",
+   "year": 2024,
+   "type": "review",
+   "works": 1251,
+   "items": 1052.476,
+   "expected_citations": 5.430927096865951
+  },
+  {
+   "category": "P5.04",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 8,
+   "items": 5.798,
+   "expected_citations": 1.3171380338629857
+  },
+  {
+   "category": "P5.05",
+   "year": 2021,
+   "type": null,
+   "works": 118113,
+   "items": 104904.521,
+   "expected_citations": 1.7288001219272313
+  },
+  {
+   "category": "P5.05",
+   "year": 2021,
+   "type": "article",
+   "works": 117878,
+   "items": 104705.56,
+   "expected_citations": 1.6969289318978538
+  },
+  {
+   "category": "P5.05",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 4,
+   "items": 3.5,
+   "expected_citations": 6
+  },
+  {
+   "category": "P5.05",
+   "year": 2021,
+   "type": "review",
+   "works": 231,
+   "items": 195.461,
+   "expected_citations": 18.725229100008004
+  },
+  {
+   "category": "P5.05",
+   "year": 2022,
+   "type": null,
+   "works": 120288,
+   "items": 106496.788,
+   "expected_citations": 1.2816914512377475
+  },
+  {
+   "category": "P5.05",
+   "year": 2022,
+   "type": "article",
+   "works": 120016,
+   "items": 106260.29,
+   "expected_citations": 1.2519774246042343
+  },
+  {
+   "category": "P5.05",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 8,
+   "items": 7.617,
+   "expected_citations": 2.1229050135066316
+  },
+  {
+   "category": "P5.05",
+   "year": 2022,
+   "type": "review",
+   "works": 264,
+   "items": 228.881,
+   "expected_citations": 15.048732929978323
+  },
+  {
+   "category": "P5.05",
+   "year": 2023,
+   "type": null,
+   "works": 136973,
+   "items": 122248.431,
+   "expected_citations": 0.8172808264592993
+  },
+  {
+   "category": "P5.05",
+   "year": 2023,
+   "type": "article",
+   "works": 136658,
+   "items": 121980.145,
+   "expected_citations": 0.8012925842076654
+  },
+  {
+   "category": "P5.05",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 27,
+   "items": 21.785,
+   "expected_citations": 0.5049366154931718
+  },
+  {
+   "category": "P5.05",
+   "year": 2023,
+   "type": "review",
+   "works": 288,
+   "items": 246.501,
+   "expected_citations": 8.756594606460393
+  },
+  {
+   "category": "P5.05",
+   "year": 2024,
+   "type": null,
+   "works": 150654,
+   "items": 134754.691,
+   "expected_citations": 0.4294250493288379
+  },
+  {
+   "category": "P5.05",
+   "year": 2024,
+   "type": "article",
+   "works": 150299,
+   "items": 134448.927,
+   "expected_citations": 0.42217112152241115
+  },
+  {
+   "category": "P5.05",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 4,
+   "items": 3.217,
+   "expected_citations": 0.445945942503658
+  },
+  {
+   "category": "P5.05",
+   "year": 2024,
+   "type": "review",
+   "works": 350,
+   "items": 301.546,
+   "expected_citations": 3.658314315994319
+  },
+  {
+   "category": "P5.05",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 2
+  },
+  {
+   "category": "P5.06",
+   "year": 2021,
+   "type": null,
+   "works": 95718,
+   "items": 78648.46,
+   "expected_citations": 3.7640528683688914
+  },
+  {
+   "category": "P5.06",
+   "year": 2021,
+   "type": "article",
+   "works": 95489,
+   "items": 78463.123,
+   "expected_citations": 3.6908187653304916
+  },
+  {
+   "category": "P5.06",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 9,
+   "items": 7.045,
+   "expected_citations": 4.78245605478241
+  },
+  {
+   "category": "P5.06",
+   "year": 2021,
+   "type": "review",
+   "works": 219,
+   "items": 177.292,
+   "expected_citations": 36.133084461836845
+  },
+  {
+   "category": "P5.06",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 4
+  },
+  {
+   "category": "P5.06",
+   "year": 2022,
+   "type": null,
+   "works": 97601,
+   "items": 80171.222,
+   "expected_citations": 2.644372884645852
+  },
+  {
+   "category": "P5.06",
+   "year": 2022,
+   "type": "article",
+   "works": 97369,
+   "items": 79978.076,
+   "expected_citations": 2.59293166576175
+  },
+  {
+   "category": "P5.06",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 10,
+   "items": 7.428,
+   "expected_citations": 9.03641047084306
+  },
+  {
+   "category": "P5.06",
+   "year": 2022,
+   "type": "review",
+   "works": 221,
+   "items": 184.717,
+   "expected_citations": 24.67441950917391
+  },
+  {
+   "category": "P5.06",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 0
+  },
+  {
+   "category": "P5.06",
+   "year": 2023,
+   "type": null,
+   "works": 104880,
+   "items": 86465.558,
+   "expected_citations": 1.7072946799276445
+  },
+  {
+   "category": "P5.06",
+   "year": 2023,
+   "type": "article",
+   "works": 104590,
+   "items": 86216.91,
+   "expected_citations": 1.6804627559147751
+  },
+  {
+   "category": "P5.06",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 16,
+   "items": 13.822,
+   "expected_citations": 7.747818741000953
+  },
+  {
+   "category": "P5.06",
+   "year": 2023,
+   "type": "review",
+   "works": 270,
+   "items": 230.826,
+   "expected_citations": 11.237003422356509
+  },
+  {
+   "category": "P5.06",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 4,
+   "items": 4,
+   "expected_citations": 9.25
+  },
+  {
+   "category": "P5.06",
+   "year": 2024,
+   "type": null,
+   "works": 116613,
+   "items": 96220.965,
+   "expected_citations": 0.8368420113493096
+  },
+  {
+   "category": "P5.06",
+   "year": 2024,
+   "type": "article",
+   "works": 116207,
+   "items": 95875.955,
+   "expected_citations": 0.8231288234322153
+  },
+  {
+   "category": "P5.06",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 18,
+   "items": 16.234,
+   "expected_citations": 2.3359143719973514
+  },
+  {
+   "category": "P5.06",
+   "year": 2024,
+   "type": "review",
+   "works": 388,
+   "items": 328.775,
+   "expected_citations": 4.761801549287508
+  },
+  {
+   "category": "P5.07",
+   "year": 2021,
+   "type": null,
+   "works": 77732,
+   "items": 63603.152,
+   "expected_citations": 7.066552251085878
+  },
+  {
+   "category": "P5.07",
+   "year": 2021,
+   "type": "article",
+   "works": 77375,
+   "items": 63296.018,
+   "expected_citations": 6.904174523843579
+  },
+  {
+   "category": "P5.07",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 24,
+   "items": 18.406,
+   "expected_citations": 10.539444533955415
+  },
+  {
+   "category": "P5.07",
+   "year": 2021,
+   "type": "review",
+   "works": 333,
+   "items": 288.728,
+   "expected_citations": 42.442184790538164
+  },
+  {
+   "category": "P5.07",
+   "year": 2022,
+   "type": null,
+   "works": 79624,
+   "items": 65009.906,
+   "expected_citations": 4.965640321518592
+  },
+  {
+   "category": "P5.07",
+   "year": 2022,
+   "type": "article",
+   "works": 79151,
+   "items": 64611.958,
+   "expected_citations": 4.841902346713633
+  },
+  {
+   "category": "P5.07",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 36,
+   "items": 29.119,
+   "expected_citations": 16.760380018140555
+  },
+  {
+   "category": "P5.07",
+   "year": 2022,
+   "type": "review",
+   "works": 436,
+   "items": 367.83,
+   "expected_citations": 25.767305688338347
+  },
+  {
+   "category": "P5.07",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 5
+  },
+  {
+   "category": "P5.07",
+   "year": 2023,
+   "type": null,
+   "works": 86381,
+   "items": 70649.017,
+   "expected_citations": 3.0651438650041483
+  },
+  {
+   "category": "P5.07",
+   "year": 2023,
+   "type": "article",
+   "works": 85885,
+   "items": 70229.855,
+   "expected_citations": 2.977999466085466
+  },
+  {
+   "category": "P5.07",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 37,
+   "items": 25.834,
+   "expected_citations": 5.350343551900406
+  },
+  {
+   "category": "P5.07",
+   "year": 2023,
+   "type": "review",
+   "works": 455,
+   "items": 390.026,
+   "expected_citations": 18.618249282365795
+  },
+  {
+   "category": "P5.07",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 4,
+   "items": 3.303,
+   "expected_citations": 1.5498008097552665
+  },
+  {
+   "category": "P5.07",
+   "year": 2024,
+   "type": null,
+   "works": 95494,
+   "items": 77972.07,
+   "expected_citations": 1.5672269457670047
+  },
+  {
+   "category": "P5.07",
+   "year": 2024,
+   "type": "article",
+   "works": 94826,
+   "items": 77403.436,
+   "expected_citations": 1.524302623913252
+  },
+  {
+   "category": "P5.07",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 33,
+   "items": 24.808,
+   "expected_citations": 3.7556811187358856
+  },
+  {
+   "category": "P5.07",
+   "year": 2024,
+   "type": "review",
+   "works": 629,
+   "items": 538.901,
+   "expected_citations": 7.638816298607153
+  },
+  {
+   "category": "P5.07",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 6,
+   "items": 4.925,
+   "expected_citations": 0.7985086377187931
+  },
+  {
+   "category": "P5.08",
+   "year": 2021,
+   "type": null,
+   "works": 74870,
+   "items": 62665.86,
+   "expected_citations": 6.866011948427302
+  },
+  {
+   "category": "P5.08",
+   "year": 2021,
+   "type": "article",
+   "works": 74438,
+   "items": 62290.751,
+   "expected_citations": 6.642484950518072
+  },
+  {
+   "category": "P5.08",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 20,
+   "items": 17.12,
+   "expected_citations": 39.05564237367818
+  },
+  {
+   "category": "P5.08",
+   "year": 2021,
+   "type": "review",
+   "works": 402,
+   "items": 351.027,
+   "expected_citations": 45.002262067531674
+  },
+  {
+   "category": "P5.08",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 10,
+   "items": 6.962,
+   "expected_citations": 4.816495618130999
+  },
+  {
+   "category": "P5.08",
+   "year": 2022,
+   "type": null,
+   "works": 78136,
+   "items": 65311.467,
+   "expected_citations": 4.607388671623804
+  },
+  {
+   "category": "P5.08",
+   "year": 2022,
+   "type": "article",
+   "works": 77539,
+   "items": 64798.719,
+   "expected_citations": 4.419238336544141
+  },
+  {
+   "category": "P5.08",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 49,
+   "items": 43.417,
+   "expected_citations": 20.45828136992013
+  },
+  {
+   "category": "P5.08",
+   "year": 2022,
+   "type": "review",
+   "works": 540,
+   "items": 463.275,
+   "expected_citations": 29.39303435730617
+  },
+  {
+   "category": "P5.08",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 8,
+   "items": 6.057,
+   "expected_citations": 8.096931683812455
+  },
+  {
+   "category": "P5.08",
+   "year": 2023,
+   "type": null,
+   "works": 84946,
+   "items": 70846.887,
+   "expected_citations": 2.9237598939325014
+  },
+  {
+   "category": "P5.08",
+   "year": 2023,
+   "type": "article",
+   "works": 84279,
+   "items": 70275.948,
+   "expected_citations": 2.827997410745196
+  },
+  {
+   "category": "P5.08",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 67,
+   "items": 57.032,
+   "expected_citations": 15.4024871029681
+  },
+  {
+   "category": "P5.08",
+   "year": 2023,
+   "type": "review",
+   "works": 584,
+   "items": 501.833,
+   "expected_citations": 14.922511423067913
+  },
+  {
+   "category": "P5.08",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 16,
+   "items": 12.075,
+   "expected_citations": 2.654734899245742
+  },
+  {
+   "category": "P5.08",
+   "year": 2024,
+   "type": null,
+   "works": 97317,
+   "items": 80892.158,
+   "expected_citations": 1.3735099751081512
+  },
+  {
+   "category": "P5.08",
+   "year": 2024,
+   "type": "article",
+   "works": 96511,
+   "items": 80213.851,
+   "expected_citations": 1.3329812117142807
+  },
+  {
+   "category": "P5.08",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 54,
+   "items": 46.225,
+   "expected_citations": 17.174288675180595
+  },
+  {
+   "category": "P5.08",
+   "year": 2024,
+   "type": "review",
+   "works": 724,
+   "items": 614.387,
+   "expected_citations": 5.471952250248517
+  },
+  {
+   "category": "P5.08",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 28,
+   "items": 17.695,
+   "expected_citations": 1.5176641459560212
+  },
+  {
+   "category": "P6.01",
+   "year": 2021,
+   "type": null,
+   "works": 103453,
+   "items": 84822.675,
+   "expected_citations": 1.1925273508371788
+  },
+  {
+   "category": "P6.01",
+   "year": 2021,
+   "type": "article",
+   "works": 103340,
+   "items": 84735.16,
+   "expected_citations": 1.1828074572296121
+  },
+  {
+   "category": "P6.01",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 19,
+   "items": 15.318,
+   "expected_citations": 2.35328280596479
+  },
+  {
+   "category": "P6.01",
+   "year": 2021,
+   "type": "review",
+   "works": 94,
+   "items": 72.196,
+   "expected_citations": 12.35428570654873
+  },
+  {
+   "category": "P6.01",
+   "year": 2022,
+   "type": null,
+   "works": 98734,
+   "items": 80694.556,
+   "expected_citations": 0.8566523514090886
+  },
+  {
+   "category": "P6.01",
+   "year": 2022,
+   "type": "article",
+   "works": 98652,
+   "items": 80628.902,
+   "expected_citations": 0.8499422909961588
+  },
+  {
+   "category": "P6.01",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 12,
+   "items": 11.256,
+   "expected_citations": 9.772209554593493
+  },
+  {
+   "category": "P6.01",
+   "year": 2022,
+   "type": "review",
+   "works": 69,
+   "items": 53.628,
+   "expected_citations": 9.000060109439293
+  },
+  {
+   "category": "P6.01",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 0.769,
+   "expected_citations": 6
+  },
+  {
+   "category": "P6.01",
+   "year": 2023,
+   "type": null,
+   "works": 100319,
+   "items": 81925.149,
+   "expected_citations": 0.586304927175279
+  },
+  {
+   "category": "P6.01",
+   "year": 2023,
+   "type": "article",
+   "works": 100203,
+   "items": 81827.626,
+   "expected_citations": 0.5812195329730351
+  },
+  {
+   "category": "P6.01",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 17,
+   "items": 15.75,
+   "expected_citations": 3.2857588476101687
+  },
+  {
+   "category": "P6.01",
+   "year": 2023,
+   "type": "review",
+   "works": 99,
+   "items": 81.773,
+   "expected_citations": 5.155172361569688
+  },
+  {
+   "category": "P6.01",
+   "year": 2024,
+   "type": null,
+   "works": 104241,
+   "items": 85235.867,
+   "expected_citations": 0.3120112757156231
+  },
+  {
+   "category": "P6.01",
+   "year": 2024,
+   "type": "article",
+   "works": 104126,
+   "items": 85138.967,
+   "expected_citations": 0.3090542671509406
+  },
+  {
+   "category": "P6.01",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 22,
+   "items": 19.053,
+   "expected_citations": 1.8099590656442612
+  },
+  {
+   "category": "P6.01",
+   "year": 2024,
+   "type": "review",
+   "works": 93,
+   "items": 77.847,
+   "expected_citations": 3.1793795813253634
+  },
+  {
+   "category": "P6.02",
+   "year": 2021,
+   "type": null,
+   "works": 145815,
+   "items": 128587.093,
+   "expected_citations": 1.5851222850187192
+  },
+  {
+   "category": "P6.02",
+   "year": 2021,
+   "type": "article",
+   "works": 145543,
+   "items": 128359.941,
+   "expected_citations": 1.5557331102765926
+  },
+  {
+   "category": "P6.02",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 10,
+   "items": 6.761,
+   "expected_citations": 13.94499684517041
+  },
+  {
+   "category": "P6.02",
+   "year": 2021,
+   "type": "review",
+   "works": 262,
+   "items": 220.391,
+   "expected_citations": 18.322795201820618
+  },
+  {
+   "category": "P6.02",
+   "year": 2022,
+   "type": null,
+   "works": 147965,
+   "items": 130288.603,
+   "expected_citations": 1.177193162682293
+  },
+  {
+   "category": "P6.02",
+   "year": 2022,
+   "type": "article",
+   "works": 147687,
+   "items": 130043.66,
+   "expected_citations": 1.156411109485796
+  },
+  {
+   "category": "P6.02",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 14,
+   "items": 13.212,
+   "expected_citations": 11.917431197006357
+  },
+  {
+   "category": "P6.02",
+   "year": 2022,
+   "type": "review",
+   "works": 264,
+   "items": 231.731,
+   "expected_citations": 12.227404484386605
+  },
+  {
+   "category": "P6.02",
+   "year": 2023,
+   "type": null,
+   "works": 159050,
+   "items": 140346.914,
+   "expected_citations": 0.7704600196622501
+  },
+  {
+   "category": "P6.02",
+   "year": 2023,
+   "type": "article",
+   "works": 158706,
+   "items": 140051.184,
+   "expected_citations": 0.7549863401771215
+  },
+  {
+   "category": "P6.02",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 8,
+   "items": 7.31,
+   "expected_citations": 4.462380300154477
+  },
+  {
+   "category": "P6.02",
+   "year": 2023,
+   "type": "review",
+   "works": 332,
+   "items": 285.649,
+   "expected_citations": 8.236148057364302
+  },
+  {
+   "category": "P6.02",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 4,
+   "items": 2.771,
+   "expected_citations": 3.49505612891229
+  },
+  {
+   "category": "P6.02",
+   "year": 2024,
+   "type": null,
+   "works": 169582,
+   "items": 149657.885,
+   "expected_citations": 0.4121693300647793
+  },
+  {
+   "category": "P6.02",
+   "year": 2024,
+   "type": "article",
+   "works": 169130,
+   "items": 149267.67,
+   "expected_citations": 0.4033240479744319
+  },
+  {
+   "category": "P6.02",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 8,
+   "items": 7.174,
+   "expected_citations": 2.037260446632141
+  },
+  {
+   "category": "P6.02",
+   "year": 2024,
+   "type": "review",
+   "works": 444,
+   "items": 383.041,
+   "expected_citations": 3.8286603417187415
+  },
+  {
+   "category": "P6.03",
+   "year": 2021,
+   "type": null,
+   "works": 100812,
+   "items": 85298.291,
+   "expected_citations": 1.3025801717745842
+  },
+  {
+   "category": "P6.03",
+   "year": 2021,
+   "type": "article",
+   "works": 100672,
+   "items": 85187.051,
+   "expected_citations": 1.2994323133261851
+  },
+  {
+   "category": "P6.03",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 5,
+   "items": 3.858,
+   "expected_citations": 0.08771930095574997
+  },
+  {
+   "category": "P6.03",
+   "year": 2021,
+   "type": "review",
+   "works": 135,
+   "items": 107.381,
+   "expected_citations": 3.8434680886874686
+  },
+  {
+   "category": "P6.03",
+   "year": 2022,
+   "type": null,
+   "works": 113003,
+   "items": 96232.923,
+   "expected_citations": 0.8765084969493063
+  },
+  {
+   "category": "P6.03",
+   "year": 2022,
+   "type": "article",
+   "works": 112923,
+   "items": 96178.756,
+   "expected_citations": 0.8665631838370816
+  },
+  {
+   "category": "P6.03",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 1,
+   "items": 0.453,
+   "expected_citations": 5
+  },
+  {
+   "category": "P6.03",
+   "year": 2022,
+   "type": "review",
+   "works": 79,
+   "items": 53.714,
+   "expected_citations": 18.649476107559767
+  },
+  {
+   "category": "P6.03",
+   "year": 2023,
+   "type": null,
+   "works": 112577,
+   "items": 95471.053,
+   "expected_citations": 0.7077722732822933
+  },
+  {
+   "category": "P6.03",
+   "year": 2023,
+   "type": "article",
+   "works": 112470,
+   "items": 95389.256,
+   "expected_citations": 0.7030600026526864
+  },
+  {
+   "category": "P6.03",
+   "year": 2023,
+   "type": "review",
+   "works": 107,
+   "items": 81.797,
+   "expected_citations": 6.203077207682108
+  },
+  {
+   "category": "P6.03",
+   "year": 2024,
+   "type": null,
+   "works": 119579,
+   "items": 101729.907,
+   "expected_citations": 0.3327213381391293
+  },
+  {
+   "category": "P6.03",
+   "year": 2024,
+   "type": "article",
+   "works": 119437,
+   "items": 101615.324,
+   "expected_citations": 0.32912701791948806
+  },
+  {
+   "category": "P6.03",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 4,
+   "items": 2.89,
+   "expected_citations": 2.0418179035354176
+  },
+  {
+   "category": "P6.03",
+   "year": 2024,
+   "type": "review",
+   "works": 138,
+   "items": 111.693,
+   "expected_citations": 3.5585091055932696
+  },
+  {
+   "category": "P6.04",
+   "year": 2021,
+   "type": null,
+   "works": 64351,
+   "items": 53639.544,
+   "expected_citations": 1.2758464251197463
+  },
+  {
+   "category": "P6.04",
+   "year": 2021,
+   "type": "article",
+   "works": 64183,
+   "items": 53500.547,
+   "expected_citations": 1.2629334454509493
+  },
+  {
+   "category": "P6.04",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 4,
+   "items": 3.119,
+   "expected_citations": 1.5078597298301035
+  },
+  {
+   "category": "P6.04",
+   "year": 2021,
+   "type": "review",
+   "works": 162,
+   "items": 133.879,
+   "expected_citations": 6.292925215569936
+  },
+  {
+   "category": "P6.04",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 2,
+   "items": 2,
+   "expected_citations": 10.5
+  },
+  {
+   "category": "P6.04",
+   "year": 2022,
+   "type": null,
+   "works": 64461,
+   "items": 53671.361,
+   "expected_citations": 0.9859922160076717
+  },
+  {
+   "category": "P6.04",
+   "year": 2022,
+   "type": "article",
+   "works": 64241,
+   "items": 53477.212,
+   "expected_citations": 0.951435227085992
+  },
+  {
+   "category": "P6.04",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 5,
+   "items": 4.352,
+   "expected_citations": 7.987373731303464
+  },
+  {
+   "category": "P6.04",
+   "year": 2022,
+   "type": "review",
+   "works": 213,
+   "items": 188.009,
+   "expected_citations": 10.607099023794534
+  },
+  {
+   "category": "P6.04",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 2,
+   "items": 1.788,
+   "expected_citations": 5.847457707921378
+  },
+  {
+   "category": "P6.04",
+   "year": 2023,
+   "type": null,
+   "works": 69921,
+   "items": 58354.611,
+   "expected_citations": 0.6781541235471779
+  },
+  {
+   "category": "P6.04",
+   "year": 2023,
+   "type": "article",
+   "works": 69667,
+   "items": 58144.544,
+   "expected_citations": 0.6620956558392268
+  },
+  {
+   "category": "P6.04",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 8,
+   "items": 7.512,
+   "expected_citations": 3.860538819964943
+  },
+  {
+   "category": "P6.04",
+   "year": 2023,
+   "type": "review",
+   "works": 242,
+   "items": 199.167,
+   "expected_citations": 5.2070288433353165
+  },
+  {
+   "category": "P6.04",
+   "year": 2023,
+   "type": "software-paper",
+   "works": 4,
+   "items": 3.388,
+   "expected_citations": 2.9819277018343247
+  },
+  {
+   "category": "P6.04",
+   "year": 2024,
+   "type": null,
+   "works": 74568,
+   "items": 61885.508,
+   "expected_citations": 0.38490445984973537
+  },
+  {
+   "category": "P6.04",
+   "year": 2024,
+   "type": "article",
+   "works": 74251,
+   "items": 61618.684,
+   "expected_citations": 0.3742822089969428
+  },
+  {
+   "category": "P6.04",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 13,
+   "items": 11.31,
+   "expected_citations": 2.2820531077324357
+  },
+  {
+   "category": "P6.04",
+   "year": 2024,
+   "type": "review",
+   "works": 300,
+   "items": 253.65,
+   "expected_citations": 2.866653530046806
+  },
+  {
+   "category": "P6.04",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 4,
+   "items": 1.864,
+   "expected_citations": 2.303395586999295
+  },
+  {
+   "category": "P6.05",
+   "year": 2021,
+   "type": null,
+   "works": 29787,
+   "items": 21360.535,
+   "expected_citations": 2.0976582594253137
+  },
+  {
+   "category": "P6.05",
+   "year": 2021,
+   "type": "article",
+   "works": 29741,
+   "items": 21326.838,
+   "expected_citations": 2.07650166419648
+  },
+  {
+   "category": "P6.05",
+   "year": 2021,
+   "type": "data-paper",
+   "works": 4,
+   "items": 2.465,
+   "expected_citations": 0.7752241272848489
+  },
+  {
+   "category": "P6.05",
+   "year": 2021,
+   "type": "review",
+   "works": 41,
+   "items": 30.232,
+   "expected_citations": 16.83546814510636
+  },
+  {
+   "category": "P6.05",
+   "year": 2021,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 11
+  },
+  {
+   "category": "P6.05",
+   "year": 2022,
+   "type": null,
+   "works": 29937,
+   "items": 21655.938,
+   "expected_citations": 1.508789863559625
+  },
+  {
+   "category": "P6.05",
+   "year": 2022,
+   "type": "article",
+   "works": 29886,
+   "items": 21619.327,
+   "expected_citations": 1.4890328843102658
+  },
+  {
+   "category": "P6.05",
+   "year": 2022,
+   "type": "data-paper",
+   "works": 4,
+   "items": 2.026,
+   "expected_citations": 5.358595192671285
+  },
+  {
+   "category": "P6.05",
+   "year": 2022,
+   "type": "review",
+   "works": 46,
+   "items": 33.585,
+   "expected_citations": 14.009490309158386
+  },
+  {
+   "category": "P6.05",
+   "year": 2022,
+   "type": "software-paper",
+   "works": 1,
+   "items": 1,
+   "expected_citations": 1
+  },
+  {
+   "category": "P6.05",
+   "year": 2023,
+   "type": null,
+   "works": 32860,
+   "items": 23862.272,
+   "expected_citations": 1.029405104432899
+  },
+  {
+   "category": "P6.05",
+   "year": 2023,
+   "type": "article",
+   "works": 32793,
+   "items": 23814.746,
+   "expected_citations": 1.0125744445958627
+  },
+  {
+   "category": "P6.05",
+   "year": 2023,
+   "type": "data-paper",
+   "works": 2,
+   "items": 1.232,
+   "expected_citations": 0
+  },
+  {
+   "category": "P6.05",
+   "year": 2023,
+   "type": "review",
+   "works": 65,
+   "items": 46.294,
+   "expected_citations": 9.714957331709146
+  },
+  {
+   "category": "P6.05",
+   "year": 2024,
+   "type": null,
+   "works": 36798,
+   "items": 26753.435,
+   "expected_citations": 0.5404832028902227
+  },
+  {
+   "category": "P6.05",
+   "year": 2024,
+   "type": "article",
+   "works": 36725,
+   "items": 26700.571,
+   "expected_citations": 0.5340215886468546
+  },
+  {
+   "category": "P6.05",
+   "year": 2024,
+   "type": "data-paper",
+   "works": 8,
+   "items": 4.521,
+   "expected_citations": 0.624066547575682
+  },
+  {
+   "category": "P6.05",
+   "year": 2024,
+   "type": "review",
+   "works": 64,
+   "items": 48,
+   "expected_citations": 4.1165423572413795
+  },
+  {
+   "category": "P6.05",
+   "year": 2024,
+   "type": "software-paper",
+   "works": 1,
+   "items": 0.343,
+   "expected_citations": 2
+  }
+ ]
+}

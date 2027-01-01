@@ -1,0 +1,98 @@
+[
+ {
+  "id": "identity_conflict",
+  "step": "identity",
+  "text": "Its ISSNs belong to more than one registered journal.",
+  "left_here": 80,
+  "applies_to": 80,
+  "only_reason": 37
+ },
+ {
+  "id": "identity_shared",
+  "step": "identity",
+  "text": "It shares a registered journal with another entry.",
+  "left_here": 73,
+  "applies_to": 73,
+  "only_reason": 18
+ },
+ {
+  "id": "not_in_sources",
+  "step": "publications",
+  "text": "No source used places a publication in it.",
+  "left_here": 16787,
+  "applies_to": 16790,
+  "only_reason": 1
+ },
+ {
+  "id": "no_items_in_window",
+  "step": "publications",
+  "text": "No article, review, data paper or software paper in the window.",
+  "left_here": 56539,
+  "applies_to": 56580,
+  "only_reason": 18997
+ },
+ {
+  "id": "mostly_other_paper_types",
+  "step": "publications",
+  "text": "More conference papers, preprints and book chapters than eligible items.",
+  "left_here": 250,
+  "applies_to": 250,
+  "only_reason": 106
+ },
+ {
+  "id": "too_few_items",
+  "step": "data",
+  "text": "Fewer than 10 eligible items in the window.",
+  "left_here": 13924,
+  "applies_to": 13926,
+  "only_reason": 3085
+ },
+ {
+  "id": "citations_not_observable",
+  "step": "data",
+  "text": "Citations can be observed for under 75% of the items.",
+  "left_here": 14921,
+  "applies_to": 19529,
+  "only_reason": 8603
+ },
+ {
+  "id": "inventory_incomplete",
+  "step": "data",
+  "text": "Under 50% of the DOIs Crossref counts are in the inventory.",
+  "left_here": 255,
+  "applies_to": 357,
+  "only_reason": 169
+ },
+ {
+  "id": "no_comparison_group",
+  "step": "data",
+  "text": "No item has a usable group for expected citations.",
+  "left_here": 2,
+  "applies_to": 65,
+  "only_reason": 0
+ },
+ {
+  "id": "subject_unknown",
+  "step": "subject",
+  "text": "No subject could be derived from its publications.",
+  "left_here": 30,
+  "applies_to": 28211,
+  "only_reason": 30
+ },
+ {
+  "id": "no_single_category",
+  "step": "subject",
+  "text": "No category holds 35% of its publications.",
+  "left_here": 9039,
+  "applies_to": 19769,
+  "only_reason": 9039
+ },
+ {
+  "id": "subject_uncertain",
+  "step": "subject",
+  "text": "A leading category, but not at high confidence.",
+  "left_here": 23959,
+  "applies_to": 54509,
+  "only_reason": 23959
+ }
+]

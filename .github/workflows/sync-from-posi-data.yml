@@ -89,6 +89,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/release-rankings.sh | tee -a "$GITHUB_STEP_SUMMARY"
 
+      - name: Mirror the benchmark snapshots
+        # Every run; writes only when posi-data has a new one. A snapshot that
+        # fails its checks is not published, and does not stop the data snapshot.
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          node scripts/mirror-benchmarks.mjs _posi-data | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Commit
         run: |
           rm -rf _posi-data
@@ -99,6 +107,8 @@ jobs:
           if [ "${{ steps.decide.outputs.publish }}" = "true" ]; then
             git commit -m "Publish snapshot ${{ steps.decide.outputs.id }}"
             echo "Published snapshot ${{ steps.decide.outputs.id }}: $(node -p "const c=require('./current.json');c.type+(c.release?' '+c.release:'')")" >> "$GITHUB_STEP_SUMMARY"
+          elif ! git diff --staged --quiet -- benchmarks; then
+            git commit -m "Mirror benchmark snapshots"
           else
             git commit -m "Move snapshot data to releases"
           fi

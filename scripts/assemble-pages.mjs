@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Assembles the GitHub Pages site for data.posi.panorama-sg.com into _site/:
 //
-//   current.json, releases/                          from this repository
+//   current.json, releases/, benchmarks/             from this repository
 //   downloads/rankings/                               the newest archive of each year's
 //                                                     Citation Ranking (ranking-<year>[-r<n>]
 //                                                     releases), with index.json listing them
@@ -96,7 +96,7 @@ const mib = b => `${(b / 1048576).toFixed(0)} MiB`
 
 rmSync(OUT, { recursive: true, force: true })
 mkdirSync(OUT)
-for (const f of ['CNAME', '.nojekyll', 'current.json', 'README.md', 'releases', 'downloads', 'snapshots']) {
+for (const f of ['CNAME', '.nojekyll', 'current.json', 'README.md', 'releases', 'benchmarks', 'downloads', 'snapshots']) {
   if (existsSync(f)) cpSync(f, join(OUT, f), { recursive: true })
 }
 cpSync(siteDir, join(OUT, 'site', stamp.format), { recursive: true })

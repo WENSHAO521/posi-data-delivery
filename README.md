@@ -40,6 +40,11 @@ snapshots/<snapshot-id>/
     citation-ranking.json.gz         POSI Citation Ranking edition (PNCI-1.0), from the first PNCI cycle on
     pcs-q.json.gz                    PCS edition: PCS values (its PCS-Q quartiles are retired)
     citation-rankings.json           archive of the retired PCI-based Citation Q
+benchmarks/                          snapshots of the comparison population, mirrored from posi-data
+  index.json                         every snapshot: status, method, totals, what it replaces
+  <id>/manifest.json                 method, versions, window, cutoff, SHA-256 of every file
+  <id>/populations.json, categories.json, composition.json, criteria.json,
+       exclusions.json, publications.json
 downloads/rankings/                  Citation Ranking downloads, the newest archive of each year
   index.json                         every edition: year, archive, versions, counts, files
   citation-ranking-<year>.json.gz    the edition itself, as published
@@ -97,6 +102,22 @@ Ranking and POSI Zones. In `citation-ranking.json.gz` each record carries
 The only quartile POSI publishes is the Citation Quartile. The legacy E-Q /
 M-Q fields in the corpus and the PCS-Q fields in `pcs-q.json.gz` are kept for
 the record and are not evaluation results.
+
+## Benchmark snapshots
+
+`benchmarks/` says which journals a Citation Ranking would compare with each
+other, and why others are left out
+([GLOBAL-BENCHMARK-1.0-SPEC.md](https://github.com/WENSHAO521/posi-data/blob/master/GLOBAL-BENCHMARK-1.0-SPEC.md)).
+In `index.json`, a snapshot with `"status": "experimental"` is a trial: no
+published rank, quartile or zone uses it, and `current` stays `null` until one
+is in force. Snapshots hold totals, never a list of journals, and are not the
+same as the Global Benchmark collections in `snapshots/`, a small reference
+set of journal records. `scripts/mirror-benchmarks.mjs` copies them on every
+sync, checks each file against its manifest and never changes a published one.
+
+The register of evaluation methods, in force and experimental, is machine
+readable in each data snapshot: `collections/governance.json`, field
+`method_registry`.
 
 ## Snapshots and releases
 

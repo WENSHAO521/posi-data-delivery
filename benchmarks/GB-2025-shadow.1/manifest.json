@@ -1,0 +1,87 @@
+{
+ "snapshot_id": "GB-2025-shadow.1",
+ "shadow": true,
+ "method": "GLOBAL-BENCHMARK-1.0-shadow.1",
+ "metric_year": 2025,
+ "ranking_indicator": "PNCI-2.0-shadow.1",
+ "window": {
+  "items": [
+   2021,
+   2024
+  ],
+  "citing": [
+   2021,
+   2025
+  ]
+ },
+ "observation_cutoff": {
+  "publications_and_citations": "2026-10-14",
+  "opencitations": "10.6084/m9.figshare.24356626.v8",
+  "citing_year": 2025
+ },
+ "versions": {
+  "graph": "GRAPH-0.1",
+  "inventory": "INVENTORY-0.1",
+  "subjects": "PSC-CROSSWALK-1.0-shadow",
+  "taxonomy": "PSC 1.0.0"
+ },
+ "replaces": null,
+ "because": null,
+ "created": "2026-12-31",
+ "inputs": [
+  {
+   "role": "indicator_run",
+   "file": "summary.json",
+   "sha256": "0d4ea687995e7ff0da9183669ee4366aa4d112b04c5b0abe3d09099995f7abe2"
+  },
+  {
+   "role": "registry",
+   "file": "corpus.json.gz",
+   "sha256": "903899dc1daa4876955516709470f09dab4a3bf97a0c0da0e93880ca39388383"
+  },
+  {
+   "role": "identities",
+   "file": "journal-identities.jsonl",
+   "sha256": "e2f0c68fea958cd64db6cb8dc0ecf7ef0f64db5df97b1ed6c703ae39583c91b8"
+  },
+  {
+   "role": "indicators",
+   "file": "indicators.jsonl.gz",
+   "sha256": "11cff3242721c59576f2647703f9ed486d6e0fc27079bbd0032a1236207b82c7"
+  },
+  {
+   "role": "subjects",
+   "file": "journal-subjects-2026-12-shadow.jsonl.gz",
+   "sha256": "901c9c85bfa9ba1512aecc2f1e76b927eeb64670d1a1f9796cc8b5849e3c34eb"
+  },
+  {
+   "role": "core_collection",
+   "file": "core-collection.json",
+   "sha256": "28824459b95ef06d977f5f74e3403c235d3ffe0c08675b5ec11324bcfcb1daba"
+  },
+  {
+   "role": "taxonomy",
+   "file": "v1.0.json",
+   "sha256": "c2d7f9e82cd35e55c3738aa0d535b9f62996cd8794287747bfbdef7643619686"
+  },
+  {
+   "role": "citation_graph",
+   "file": "graph.json",
+   "sha256": "3e2f65bccbff6bc1354727ea72f75525e8fc5644229f10bfe07088c64def15cc"
+  }
+ ],
+ "files": {
+  "criteria.json": "f3013d638d078302f08a184a7460a9747cf2d62afd11d60452e18740b606bce2",
+  "populations.json": "4aa912bc17c65a9c02b20c4e7eb43d22faaf0469535f73c28577bcb9884db4fb",
+  "exclusions.json": "39c98c6f92f2dcfc04430456904a1f0b605cdee4a8f411c141457254913800e4",
+  "categories.json": "8e6ed8101d1b7525a7caf33a5afe70e985c0435d66aebadfbff4ac38ff049e51",
+  "composition.json": "cfbc8a1e198e9cafab7df81d5c7b3020bcc3566d81956407e5bd7751d2e2ac3b",
+  "publications.json": "f2471cc69676ac9a59fd66df79b20b2b50a24f4b7d832cc0ca1e6106388f29ab"
+ },
+ "journal_list": {
+  "file": "journals.jsonl.gz",
+  "journals": 192330,
+  "sha256_uncompressed": "4babc1c18bb300a2e1bf803848dec48c1a640b080abcbdab472ff63c99b96dc0",
+  "public": false
+ }
+}

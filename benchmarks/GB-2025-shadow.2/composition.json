@@ -1,0 +1,1220 @@
+{
+ "region": {
+  "South-East Asia": {
+   "registry": 32424,
+   "active": 27759,
+   "evaluation_eligible": 20347,
+   "benchmark": 11591,
+   "standard": 9341,
+   "rate": 0.418
+  },
+  "Northern, Southern and Western Europe": {
+   "registry": 33282,
+   "active": 23042,
+   "evaluation_eligible": 19871,
+   "benchmark": 13603,
+   "standard": 11787,
+   "rate": 0.59
+  },
+  "North America": {
+   "registry": 21981,
+   "active": 14450,
+   "evaluation_eligible": 11232,
+   "benchmark": 7453,
+   "standard": 6271,
+   "rate": 0.516
+  },
+  "unknown": {
+   "registry": 31202,
+   "active": 12089,
+   "evaluation_eligible": 8147,
+   "benchmark": 4511,
+   "standard": 3170,
+   "rate": 0.373
+  },
+  "Latin America and Caribbean": {
+   "registry": 12079,
+   "active": 10037,
+   "evaluation_eligible": 6865,
+   "benchmark": 4390,
+   "standard": 3683,
+   "rate": 0.437
+  },
+  "Eastern Europe": {
+   "registry": 11843,
+   "active": 9418,
+   "evaluation_eligible": 8378,
+   "benchmark": 5721,
+   "standard": 5049,
+   "rate": 0.607
+  },
+  "South Asia": {
+   "registry": 10310,
+   "active": 7157,
+   "evaluation_eligible": 4903,
+   "benchmark": 3016,
+   "standard": 2358,
+   "rate": 0.421
+  },
+  "East Asia": {
+   "registry": 27272,
+   "active": 5960,
+   "evaluation_eligible": 3425,
+   "benchmark": 2240,
+   "standard": 1781,
+   "rate": 0.376
+  },
+  "West Asia": {
+   "registry": 4497,
+   "active": 3679,
+   "evaluation_eligible": 3031,
+   "benchmark": 1891,
+   "standard": 1580,
+   "rate": 0.514
+  },
+  "Africa": {
+   "registry": 5280,
+   "active": 3663,
+   "evaluation_eligible": 2325,
+   "benchmark": 1388,
+   "standard": 1105,
+   "rate": 0.379
+  },
+  "Oceania": {
+   "registry": 1534,
+   "active": 895,
+   "evaluation_eligible": 689,
+   "benchmark": 483,
+   "standard": 415,
+   "rate": 0.54
+  },
+  "Central Asia": {
+   "registry": 626,
+   "active": 457,
+   "evaluation_eligible": 286,
+   "benchmark": 184,
+   "standard": 142,
+   "rate": 0.403
+  }
+ },
+ "country": {
+  "ID": {
+   "registry": 28442,
+   "active": 24624,
+   "evaluation_eligible": 18745,
+   "benchmark": 10723,
+   "standard": 8615,
+   "rate": 0.435
+  },
+  "US": {
+   "registry": 20384,
+   "active": 13305,
+   "evaluation_eligible": 10294,
+   "benchmark": 6841,
+   "standard": 5774,
+   "rate": 0.514
+  },
+  "unknown": {
+   "registry": 31202,
+   "active": 12089,
+   "evaluation_eligible": 8147,
+   "benchmark": 4511,
+   "standard": 3170,
+   "rate": 0.373
+  },
+  "GB": {
+   "registry": 10797,
+   "active": 7797,
+   "evaluation_eligible": 7205,
+   "benchmark": 4962,
+   "standard": 4427,
+   "rate": 0.636
+  },
+  "BR": {
+   "registry": 5872,
+   "active": 4789,
+   "evaluation_eligible": 3385,
+   "benchmark": 2238,
+   "standard": 1895,
+   "rate": 0.467
+  },
+  "IN": {
+   "registry": 5261,
+   "active": 3861,
+   "evaluation_eligible": 2615,
+   "benchmark": 1671,
+   "standard": 1339,
+   "rate": 0.433
+  },
+  "RU": {
+   "registry": 4030,
+   "active": 3251,
+   "evaluation_eligible": 3038,
+   "benchmark": 1969,
+   "standard": 1783,
+   "rate": 0.606
+  },
+  "NL": {
+   "registry": 4074,
+   "active": 2770,
+   "evaluation_eligible": 2562,
+   "benchmark": 1711,
+   "standard": 1544,
+   "rate": 0.618
+  },
+  "DE": {
+   "registry": 3997,
+   "active": 2686,
+   "evaluation_eligible": 2218,
+   "benchmark": 1565,
+   "standard": 1276,
+   "rate": 0.583
+  },
+  "JP": {
+   "registry": 15575,
+   "active": 2393,
+   "evaluation_eligible": 902,
+   "benchmark": 585,
+   "standard": 447,
+   "rate": 0.244
+  },
+  "TR": {
+   "registry": 2817,
+   "active": 2385,
+   "evaluation_eligible": 2012,
+   "benchmark": 1307,
+   "standard": 1125,
+   "rate": 0.548
+  },
+  "ES": {
+   "registry": 2679,
+   "active": 2075,
+   "evaluation_eligible": 1644,
+   "benchmark": 1197,
+   "standard": 986,
+   "rate": 0.577
+  },
+  "groups under 100 active journals": {
+   "registry": 2701,
+   "active": 1957,
+   "evaluation_eligible": 1412,
+   "benchmark": 793,
+   "standard": 600,
+   "rate": 0.405
+  },
+  "UA": {
+   "registry": 2261,
+   "active": 1940,
+   "evaluation_eligible": 1768,
+   "benchmark": 1290,
+   "standard": 1142,
+   "rate": 0.665
+  },
+  "PL": {
+   "registry": 2538,
+   "active": 1862,
+   "evaluation_eligible": 1626,
+   "benchmark": 1106,
+   "standard": 973,
+   "rate": 0.594
+  },
+  "KR": {
+   "registry": 2442,
+   "active": 1761,
+   "evaluation_eligible": 1455,
+   "benchmark": 963,
+   "standard": 814,
+   "rate": 0.547
+  },
+  "FR": {
+   "registry": 2643,
+   "active": 1637,
+   "evaluation_eligible": 1485,
+   "benchmark": 962,
+   "standard": 820,
+   "rate": 0.588
+  },
+  "CH": {
+   "registry": 1697,
+   "active": 1307,
+   "evaluation_eligible": 1214,
+   "benchmark": 779,
+   "standard": 711,
+   "rate": 0.596
+  },
+  "PK": {
+   "registry": 1628,
+   "active": 1256,
+   "evaluation_eligible": 744,
+   "benchmark": 459,
+   "standard": 368,
+   "rate": 0.365
+  },
+  "CN": {
+   "registry": 7429,
+   "active": 1217,
+   "evaluation_eligible": 662,
+   "benchmark": 409,
+   "standard": 280,
+   "rate": 0.336
+  },
+  "CA": {
+   "registry": 1595,
+   "active": 1144,
+   "evaluation_eligible": 938,
+   "benchmark": 612,
+   "standard": 497,
+   "rate": 0.535
+  },
+  "TH": {
+   "registry": 1350,
+   "active": 1137,
+   "evaluation_eligible": 101,
+   "benchmark": 42,
+   "standard": 34,
+   "rate": 0.037
+  },
+  "IT": {
+   "registry": 2285,
+   "active": 1109,
+   "evaluation_eligible": 658,
+   "benchmark": 479,
+   "standard": 385,
+   "rate": 0.432
+  },
+  "IR": {
+   "registry": 2256,
+   "active": 1087,
+   "evaluation_eligible": 750,
+   "benchmark": 452,
+   "standard": 312,
+   "rate": 0.416
+  },
+  "CO": {
+   "registry": 1235,
+   "active": 1004,
+   "evaluation_eligible": 731,
+   "benchmark": 463,
+   "standard": 394,
+   "rate": 0.461
+  },
+  "EG": {
+   "registry": 1508,
+   "active": 994,
+   "evaluation_eligible": 916,
+   "benchmark": 599,
+   "standard": 510,
+   "rate": 0.603
+  },
+  "NG": {
+   "registry": 1449,
+   "active": 956,
+   "evaluation_eligible": 365,
+   "benchmark": 170,
+   "standard": 111,
+   "rate": 0.178
+  },
+  "MX": {
+   "registry": 983,
+   "active": 867,
+   "evaluation_eligible": 633,
+   "benchmark": 407,
+   "standard": 353,
+   "rate": 0.469
+  },
+  "AR": {
+   "registry": 1003,
+   "active": 841,
+   "evaluation_eligible": 431,
+   "benchmark": 293,
+   "standard": 243,
+   "rate": 0.348
+  },
+  "RO": {
+   "registry": 1027,
+   "active": 791,
+   "evaluation_eligible": 643,
+   "benchmark": 474,
+   "standard": 389,
+   "rate": 0.599
+  },
+  "MY": {
+   "registry": 956,
+   "active": 756,
+   "evaluation_eligible": 558,
+   "benchmark": 319,
+   "standard": 276,
+   "rate": 0.422
+  },
+  "SG": {
+   "registry": 841,
+   "active": 627,
+   "evaluation_eligible": 522,
+   "benchmark": 312,
+   "standard": 273,
+   "rate": 0.498
+  },
+  "AU": {
+   "registry": 1087,
+   "active": 618,
+   "evaluation_eligible": 443,
+   "benchmark": 307,
+   "standard": 266,
+   "rate": 0.497
+  },
+  "PE": {
+   "registry": 627,
+   "active": 532,
+   "evaluation_eligible": 451,
+   "benchmark": 253,
+   "standard": 219,
+   "rate": 0.476
+  },
+  "HU": {
+   "registry": 622,
+   "active": 496,
+   "evaluation_eligible": 419,
+   "benchmark": 260,
+   "standard": 223,
+   "rate": 0.524
+  },
+  "EC": {
+   "registry": 550,
+   "active": 484,
+   "evaluation_eligible": 338,
+   "benchmark": 180,
+   "standard": 136,
+   "rate": 0.372
+  },
+  "RS": {
+   "registry": 547,
+   "active": 450,
+   "evaluation_eligible": 400,
+   "benchmark": 286,
+   "standard": 260,
+   "rate": 0.636
+  },
+  "ZA": {
+   "registry": 567,
+   "active": 438,
+   "evaluation_eligible": 361,
+   "benchmark": 257,
+   "standard": 218,
+   "rate": 0.587
+  },
+  "IQ": {
+   "registry": 515,
+   "active": 423,
+   "evaluation_eligible": 332,
+   "benchmark": 174,
+   "standard": 136,
+   "rate": 0.411
+  },
+  "NP": {
+   "registry": 514,
+   "active": 422,
+   "evaluation_eligible": 371,
+   "benchmark": 191,
+   "standard": 147,
+   "rate": 0.453
+  },
+  "CL": {
+   "registry": 497,
+   "active": 414,
+   "evaluation_eligible": 322,
+   "benchmark": 238,
+   "standard": 196,
+   "rate": 0.575
+  },
+  "CZ": {
+   "registry": 516,
+   "active": 401,
+   "evaluation_eligible": 332,
+   "benchmark": 241,
+   "standard": 209,
+   "rate": 0.601
+  },
+  "KE": {
+   "registry": 424,
+   "active": 367,
+   "evaluation_eligible": 258,
+   "benchmark": 149,
+   "standard": 113,
+   "rate": 0.406
+  },
+  "PT": {
+   "registry": 478,
+   "active": 353,
+   "evaluation_eligible": 223,
+   "benchmark": 142,
+   "standard": 111,
+   "rate": 0.402
+  },
+  "HK": {
+   "registry": 476,
+   "active": 345,
+   "evaluation_eligible": 253,
+   "benchmark": 183,
+   "standard": 160,
+   "rate": 0.53
+  },
+  "BE": {
+   "registry": 545,
+   "active": 343,
+   "evaluation_eligible": 251,
+   "benchmark": 155,
+   "standard": 128,
+   "rate": 0.452
+  },
+  "BD": {
+   "registry": 416,
+   "active": 340,
+   "evaluation_eligible": 270,
+   "benchmark": 163,
+   "standard": 133,
+   "rate": 0.479
+  },
+  "HR": {
+   "registry": 420,
+   "active": 333,
+   "evaluation_eligible": 295,
+   "benchmark": 212,
+   "standard": 192,
+   "rate": 0.637
+  },
+  "VN": {
+   "registry": 358,
+   "active": 302,
+   "evaluation_eligible": 207,
+   "benchmark": 110,
+   "standard": 81,
+   "rate": 0.364
+  },
+  "BG": {
+   "registry": 377,
+   "active": 286,
+   "evaluation_eligible": 208,
+   "benchmark": 144,
+   "standard": 126,
+   "rate": 0.503
+  },
+  "PH": {
+   "registry": 425,
+   "active": 282,
+   "evaluation_eligible": 194,
+   "benchmark": 76,
+   "standard": 58,
+   "rate": 0.27
+  },
+  "NZ": {
+   "registry": 407,
+   "active": 244,
+   "evaluation_eligible": 214,
+   "benchmark": 158,
+   "standard": 136,
+   "rate": 0.648
+  },
+  "KZ": {
+   "registry": 300,
+   "active": 235,
+   "evaluation_eligible": 201,
+   "benchmark": 122,
+   "standard": 102,
+   "rate": 0.519
+  },
+  "AT": {
+   "registry": 355,
+   "active": 233,
+   "evaluation_eligible": 168,
+   "benchmark": 112,
+   "standard": 99,
+   "rate": 0.481
+  },
+  "SK": {
+   "registry": 288,
+   "active": 230,
+   "evaluation_eligible": 205,
+   "benchmark": 151,
+   "standard": 134,
+   "rate": 0.657
+  },
+  "LT": {
+   "registry": 351,
+   "active": 220,
+   "evaluation_eligible": 192,
+   "benchmark": 139,
+   "standard": 119,
+   "rate": 0.632
+  },
+  "VE": {
+   "registry": 255,
+   "active": 214,
+   "evaluation_eligible": 85,
+   "benchmark": 56,
+   "standard": 43,
+   "rate": 0.262
+  },
+  "NO": {
+   "registry": 275,
+   "active": 211,
+   "evaluation_eligible": 185,
+   "benchmark": 127,
+   "standard": 100,
+   "rate": 0.602
+  },
+  "TW": {
+   "registry": 1295,
+   "active": 202,
+   "evaluation_eligible": 124,
+   "benchmark": 82,
+   "standard": 67,
+   "rate": 0.406
+  },
+  "DK": {
+   "registry": 325,
+   "active": 200,
+   "evaluation_eligible": 142,
+   "benchmark": 86,
+   "standard": 71,
+   "rate": 0.43
+  },
+  "AE": {
+   "registry": 256,
+   "active": 190,
+   "evaluation_eligible": 140,
+   "benchmark": 81,
+   "standard": 61,
+   "rate": 0.426
+  },
+  "SI": {
+   "registry": 221,
+   "active": 190,
+   "evaluation_eligible": 158,
+   "benchmark": 106,
+   "standard": 94,
+   "rate": 0.558
+  },
+  "UZ": {
+   "registry": 278,
+   "active": 185,
+   "evaluation_eligible": 50,
+   "benchmark": 43,
+   "standard": 25,
+   "rate": 0.232
+  },
+  "GR": {
+   "registry": 246,
+   "active": 183,
+   "evaluation_eligible": 143,
+   "benchmark": 94,
+   "standard": 71,
+   "rate": 0.514
+  },
+  "SE": {
+   "registry": 304,
+   "active": 179,
+   "evaluation_eligible": 147,
+   "benchmark": 107,
+   "standard": 86,
+   "rate": 0.598
+  },
+  "FI": {
+   "registry": 232,
+   "active": 178,
+   "evaluation_eligible": 115,
+   "benchmark": 83,
+   "standard": 73,
+   "rate": 0.466
+  },
+  "CU": {
+   "registry": 206,
+   "active": 173,
+   "evaluation_eligible": 5,
+   "benchmark": 2,
+   "standard": 2,
+   "rate": 0.012
+  },
+  "BA": {
+   "registry": 208,
+   "active": 166,
+   "evaluation_eligible": 144,
+   "benchmark": 91,
+   "standard": 73,
+   "rate": 0.548
+  },
+  "MA": {
+   "registry": 225,
+   "active": 162,
+   "evaluation_eligible": 19,
+   "benchmark": 13,
+   "standard": 8,
+   "rate": 0.08
+  },
+  "LK": {
+   "registry": 177,
+   "active": 144,
+   "evaluation_eligible": 125,
+   "benchmark": 69,
+   "standard": 54,
+   "rate": 0.479
+  },
+  "CR": {
+   "registry": 143,
+   "active": 132,
+   "evaluation_eligible": 111,
+   "benchmark": 66,
+   "standard": 55,
+   "rate": 0.5
+  },
+  "DZ": {
+   "registry": 206,
+   "active": 132,
+   "evaluation_eligible": 57,
+   "benchmark": 34,
+   "standard": 30,
+   "rate": 0.258
+  },
+  "LY": {
+   "registry": 177,
+   "active": 130,
+   "evaluation_eligible": 76,
+   "benchmark": 30,
+   "standard": 24,
+   "rate": 0.231
+  },
+  "BO": {
+   "registry": 152,
+   "active": 125,
+   "evaluation_eligible": 83,
+   "benchmark": 41,
+   "standard": 32,
+   "rate": 0.328
+  },
+  "JO": {
+   "registry": 141,
+   "active": 120,
+   "evaluation_eligible": 91,
+   "benchmark": 63,
+   "standard": 46,
+   "rate": 0.525
+  },
+  "MK": {
+   "registry": 133,
+   "active": 114,
+   "evaluation_eligible": 84,
+   "benchmark": 56,
+   "standard": 38,
+   "rate": 0.491
+  },
+  "EE": {
+   "registry": 141,
+   "active": 109,
+   "evaluation_eligible": 73,
+   "benchmark": 48,
+   "standard": 40,
+   "rate": 0.44
+  },
+  "PY": {
+   "registry": 115,
+   "active": 101,
+   "evaluation_eligible": 55,
+   "benchmark": 27,
+   "standard": 21,
+   "rate": 0.267
+  }
+ },
+ "language": {
+  "en": {
+   "registry": 80775,
+   "active": 80475,
+   "evaluation_eligible": 62941,
+   "benchmark": 40254,
+   "standard": 33798,
+   "rate": 0.5
+  },
+  "id": {
+   "registry": 10355,
+   "active": 10351,
+   "evaluation_eligible": 8586,
+   "benchmark": 4558,
+   "standard": 3661,
+   "rate": 0.44
+  },
+  "es": {
+   "registry": 6726,
+   "active": 6714,
+   "evaluation_eligible": 4569,
+   "benchmark": 2984,
+   "standard": 2435,
+   "rate": 0.444
+  },
+  "pt": {
+   "registry": 4716,
+   "active": 4707,
+   "evaluation_eligible": 3206,
+   "benchmark": 2075,
+   "standard": 1720,
+   "rate": 0.441
+  },
+  "fr": {
+   "registry": 1991,
+   "active": 1986,
+   "evaluation_eligible": 1639,
+   "benchmark": 1067,
+   "standard": 905,
+   "rate": 0.537
+  },
+  "tr": {
+   "registry": 1658,
+   "active": 1658,
+   "evaluation_eligible": 1388,
+   "benchmark": 845,
+   "standard": 690,
+   "rate": 0.51
+  },
+  "ja": {
+   "registry": 1552,
+   "active": 1550,
+   "evaluation_eligible": 73,
+   "benchmark": 40,
+   "standard": 8,
+   "rate": 0.026
+  },
+  "de": {
+   "registry": 1478,
+   "active": 1474,
+   "evaluation_eligible": 1135,
+   "benchmark": 818,
+   "standard": 583,
+   "rate": 0.555
+  },
+  "unknown": {
+   "registry": 74801,
+   "active": 1428,
+   "evaluation_eligible": 813,
+   "benchmark": 437,
+   "standard": 215,
+   "rate": 0.306
+  },
+  "ru": {
+   "registry": 1252,
+   "active": 1252,
+   "evaluation_eligible": 1022,
+   "benchmark": 637,
+   "standard": 541,
+   "rate": 0.509
+  },
+  "groups under 100 active journals": {
+   "registry": 1104,
+   "active": 1099,
+   "evaluation_eligible": 777,
+   "benchmark": 529,
+   "standard": 403,
+   "rate": 0.481
+  },
+  "ar": {
+   "registry": 1028,
+   "active": 1024,
+   "evaluation_eligible": 802,
+   "benchmark": 548,
+   "standard": 427,
+   "rate": 0.535
+  },
+  "th": {
+   "registry": 858,
+   "active": 858,
+   "evaluation_eligible": 22,
+   "benchmark": 7,
+   "standard": 5,
+   "rate": 0.008
+  },
+  "pl": {
+   "registry": 662,
+   "active": 658,
+   "evaluation_eligible": 543,
+   "benchmark": 362,
+   "standard": 316,
+   "rate": 0.55
+  },
+  "uk": {
+   "registry": 637,
+   "active": 637,
+   "evaluation_eligible": 541,
+   "benchmark": 384,
+   "standard": 329,
+   "rate": 0.603
+  },
+  "zh": {
+   "registry": 501,
+   "active": 501,
+   "evaluation_eligible": 235,
+   "benchmark": 139,
+   "standard": 86,
+   "rate": 0.277
+  },
+  "it": {
+   "registry": 481,
+   "active": 480,
+   "evaluation_eligible": 244,
+   "benchmark": 177,
+   "standard": 132,
+   "rate": 0.369
+  },
+  "fa": {
+   "registry": 474,
+   "active": 473,
+   "evaluation_eligible": 165,
+   "benchmark": 86,
+   "standard": 15,
+   "rate": 0.182
+  },
+  "hu": {
+   "registry": 318,
+   "active": 318,
+   "evaluation_eligible": 264,
+   "benchmark": 153,
+   "standard": 125,
+   "rate": 0.481
+  },
+  "ko": {
+   "registry": 253,
+   "active": 253,
+   "evaluation_eligible": 20,
+   "benchmark": 12,
+   "standard": 8,
+   "rate": 0.047
+  },
+  "nl": {
+   "registry": 189,
+   "active": 189,
+   "evaluation_eligible": 159,
+   "benchmark": 117,
+   "standard": 83,
+   "rate": 0.619
+  },
+  "hr": {
+   "registry": 184,
+   "active": 184,
+   "evaluation_eligible": 158,
+   "benchmark": 114,
+   "standard": 95,
+   "rate": 0.62
+  },
+  "vi": {
+   "registry": 134,
+   "active": 134,
+   "evaluation_eligible": 84,
+   "benchmark": 53,
+   "standard": 45,
+   "rate": 0.396
+  },
+  "da": {
+   "registry": 102,
+   "active": 102,
+   "evaluation_eligible": 56,
+   "benchmark": 34,
+   "standard": 23,
+   "rate": 0.333
+  },
+  "fi": {
+   "registry": 101,
+   "active": 101,
+   "evaluation_eligible": 57,
+   "benchmark": 41,
+   "standard": 34,
+   "rate": 0.406
+  }
+ },
+ "subject": {
+  "P5": {
+   "registry": 54424,
+   "active": 41778,
+   "evaluation_eligible": 31049,
+   "benchmark": 22954,
+   "standard": 18796,
+   "rate": 0.549
+  },
+  "P3": {
+   "registry": 32269,
+   "active": 22561,
+   "evaluation_eligible": 17508,
+   "benchmark": 12207,
+   "standard": 10236,
+   "rate": 0.541
+  },
+  "P6": {
+   "registry": 23652,
+   "active": 17622,
+   "evaluation_eligible": 13438,
+   "benchmark": 9641,
+   "standard": 7783,
+   "rate": 0.547
+  },
+  "unknown": {
+   "registry": 47980,
+   "active": 13506,
+   "evaluation_eligible": 9069,
+   "benchmark": 0,
+   "standard": 0,
+   "rate": 0
+  },
+  "P1": {
+   "registry": 17185,
+   "active": 11601,
+   "evaluation_eligible": 9311,
+   "benchmark": 6204,
+   "standard": 5297,
+   "rate": 0.535
+  },
+  "P2": {
+   "registry": 11345,
+   "active": 7540,
+   "evaluation_eligible": 6000,
+   "benchmark": 3489,
+   "standard": 2895,
+   "rate": 0.463
+  },
+  "P4": {
+   "registry": 5475,
+   "active": 3998,
+   "evaluation_eligible": 3124,
+   "benchmark": 1976,
+   "standard": 1675,
+   "rate": 0.494
+  }
+ },
+ "items": {
+  "50 to 199": {
+   "registry": 46930,
+   "active": 46843,
+   "evaluation_eligible": 40870,
+   "benchmark": 26743,
+   "standard": 24030,
+   "rate": 0.571
+  },
+  "20 to 49": {
+   "registry": 26049,
+   "active": 26017,
+   "evaluation_eligible": 21239,
+   "benchmark": 12743,
+   "standard": 10610,
+   "rate": 0.49
+  },
+  "200 to 999": {
+   "registry": 17653,
+   "active": 17612,
+   "evaluation_eligible": 16042,
+   "benchmark": 10978,
+   "standard": 10096,
+   "rate": 0.623
+  },
+  "1 to 9": {
+   "registry": 14092,
+   "active": 13929,
+   "evaluation_eligible": 0,
+   "benchmark": 0,
+   "standard": 0,
+   "rate": 0
+  },
+  "10 to 19": {
+   "registry": 10982,
+   "active": 10955,
+   "evaluation_eligible": 8352,
+   "benchmark": 3970,
+   "standard": 0,
+   "rate": 0.362
+  },
+  "1,000 or more": {
+   "registry": 3259,
+   "active": 3250,
+   "evaluation_eligible": 2996,
+   "benchmark": 2037,
+   "standard": 1946,
+   "rate": 0.627
+  },
+  "none": {
+   "registry": 73365,
+   "active": 0,
+   "evaluation_eligible": 0,
+   "benchmark": 0,
+   "standard": 0,
+   "rate": null
+  }
+ },
+ "age": {
+  "under 5": {
+   "registry": 42776,
+   "active": 31142,
+   "evaluation_eligible": 20520,
+   "benchmark": 10931,
+   "standard": 7598,
+   "rate": 0.351
+  },
+  "5 to 9": {
+   "registry": 31296,
+   "active": 28153,
+   "evaluation_eligible": 21961,
+   "benchmark": 13317,
+   "standard": 11343,
+   "rate": 0.473
+  },
+  "10 to 19": {
+   "registry": 35754,
+   "active": 27112,
+   "evaluation_eligible": 20906,
+   "benchmark": 13740,
+   "standard": 11755,
+   "rate": 0.507
+  },
+  "20 to 49": {
+   "registry": 37098,
+   "active": 22646,
+   "evaluation_eligible": 18216,
+   "benchmark": 12801,
+   "standard": 11088,
+   "rate": 0.565
+  },
+  "50 or more": {
+   "registry": 16881,
+   "active": 9553,
+   "evaluation_eligible": 7896,
+   "benchmark": 5682,
+   "standard": 4898,
+   "rate": 0.595
+  },
+  "unknown": {
+   "registry": 28525,
+   "active": 0,
+   "evaluation_eligible": 0,
+   "benchmark": 0,
+   "standard": 0,
+   "rate": null
+  }
+ },
+ "publisher_journals": {
+  "1": {
+   "registry": 21894,
+   "active": 16183,
+   "evaluation_eligible": 12528,
+   "benchmark": 7815,
+   "standard": 6288,
+   "rate": 0.483
+  },
+  "10 to 99": {
+   "registry": 54015,
+   "active": 41574,
+   "evaluation_eligible": 32086,
+   "benchmark": 20173,
+   "standard": 16391,
+   "rate": 0.485
+  },
+  "2 to 9": {
+   "registry": 36046,
+   "active": 26121,
+   "evaluation_eligible": 19115,
+   "benchmark": 11235,
+   "standard": 8961,
+   "rate": 0.43
+  },
+  "100 to 999": {
+   "registry": 24657,
+   "active": 16970,
+   "evaluation_eligible": 14552,
+   "benchmark": 9588,
+   "standard": 8092,
+   "rate": 0.565
+  },
+  "1,000 or more": {
+   "registry": 15787,
+   "active": 11103,
+   "evaluation_eligible": 10792,
+   "benchmark": 7417,
+   "standard": 6898,
+   "rate": 0.668
+  },
+  "unknown": {
+   "registry": 39931,
+   "active": 6655,
+   "evaluation_eligible": 426,
+   "benchmark": 243,
+   "standard": 52,
+   "rate": 0.037
+  }
+ },
+ "doi": {
+  "Crossref": {
+   "registry": 99824,
+   "active": 99562,
+   "evaluation_eligible": 88653,
+   "benchmark": 55954,
+   "standard": 46591,
+   "rate": 0.562
+  },
+  "mostly without DOI": {
+   "registry": 13031,
+   "active": 12983,
+   "evaluation_eligible": 61,
+   "benchmark": 27,
+   "standard": 5,
+   "rate": 0.002
+  },
+  "other agency": {
+   "registry": 5874,
+   "active": 5827,
+   "evaluation_eligible": 780,
+   "benchmark": 487,
+   "standard": 86,
+   "rate": 0.084
+  },
+  "mixed": {
+   "registry": 236,
+   "active": 234,
+   "evaluation_eligible": 5,
+   "benchmark": 3,
+   "standard": 0,
+   "rate": 0.013
+  },
+  "unknown": {
+   "registry": 73365,
+   "active": 0,
+   "evaluation_eligible": 0,
+   "benchmark": 0,
+   "standard": 0,
+   "rate": null
+  }
+ },
+ "access": {
+  "not known as open access": {
+   "registry": 114691,
+   "active": 54221,
+   "evaluation_eligible": 41451,
+   "benchmark": 26053,
+   "standard": 20613,
+   "rate": 0.48
+  },
+  "open access, not in DOAJ": {
+   "registry": 53435,
+   "active": 42723,
+   "evaluation_eligible": 28741,
+   "benchmark": 17450,
+   "standard": 14475,
+   "rate": 0.408
+  },
+  "in DOAJ": {
+   "registry": 23886,
+   "active": 21643,
+   "evaluation_eligible": 19297,
+   "benchmark": 12968,
+   "standard": 11594,
+   "rate": 0.599
+  },
+  "unknown": {
+   "registry": 318,
+   "active": 19,
+   "evaluation_eligible": 10,
+   "benchmark": 0,
+   "standard": 0,
+   "rate": 0
+  }
+ }
+}
